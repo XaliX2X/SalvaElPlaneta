@@ -1,0 +1,1465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ode><userPreferences><userPreference><key>theme</key><value>neo</value></userPreference></userPreferences><odeResources><odeResource><key>odeVersionId</key><value>20251210221640MATHFP</value></odeResource><odeResource><key>odeId</key><value>20251126041607HDNZRP</value></odeResource><odeResource><key>odeVersionName</key><value>0</value></odeResource><odeResource><key>isDownload</key><value>true</value></odeResource></odeResources><odeProperties><odeProperty><key>pp_title</key><value>Salva el Planeta</value></odeProperty><odeProperty><key>pp_lang</key><value>es</value></odeProperty><odeProperty><key>pp_author</key><value>Ronaldo Piedra</value></odeProperty><odeProperty><key>license</key><value>creative commons: attribution - share alike 4.0</value></odeProperty><odeProperty><key>pp_description</key><value>Recurso educativo creado con la finalidad de que los estudiantes que hagan uso de el puedan aprender sobre todo lo que conlleva la biodiversidad y su perdida y como ayudar al planeta</value></odeProperty><odeProperty><key>exportSource</key><value>true</value></odeProperty><odeProperty><key>pp_addExeLink</key><value>false</value></odeProperty><odeProperty><key>pp_exportElp</key><value>false</value></odeProperty><odeProperty><key>pp_addPagination</key><value>true</value></odeProperty><odeProperty><key>pp_addSearchBox</key><value>false</value></odeProperty><odeProperty><key>pp_addAccessibilityToolbar</key><value>true</value></odeProperty><odeProperty><key>pp_extraHeadContent</key><value/></odeProperty><odeProperty><key>footer</key><value/></odeProperty></odeProperties><odeNavStructures><odeNavStructure><odePageId>20251210221640QZOHFW</odePageId><odeParentPageId/><pageName>Salva el Planeta</pageName><odeNavStructureOrder>1</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titlePage</key><value>Salva el Planeta</value></odeNavStructureProperty><odeNavStructureProperty><key>titleNode</key><value>Salva el Planeta</value></odeNavStructureProperty><odeNavStructureProperty><key>titleHtml</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>editableInPage</key><value>false</value></odeNavStructureProperty><odeNavStructureProperty><key>visibility</key><value>true</value></odeNavStructureProperty><odeNavStructureProperty><key>description</key><value/></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251210221640QZOHFW</odePageId><odeBlockId>20251210221640PJLPYI</odeBlockId><blockName/><iconName>lan</iconName><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251210221640QZOHFW</odePageId><odeBlockId>20251210221640PJLPYI</odeBlockId><odeIdeviceId>20251111193026RGUFVR</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;style&gt;
+        .portada-container {
+            background: white;
+            border-radius: 20px;
+            padding: 50px 40px;
+            max-width: 800px;
+            width: 100%;
+            margin: 20px auto;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .portada-container .logo-container {
+            text-align: center;
+            margin-bottom: 30px;
+            animation: slideDown 1.2s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .portada-container .logo-container img {
+            max-width: 100%;
+            height: auto;
+            transition: transform 0.3s ease;
+        }
+
+        .portada-container .logo-container img:hover {
+            transform: scale(1.02);
+        }
+
+        .portada-container .content {
+            text-align: center;
+            animation: fadeInContent 1.5s ease-in;
+        }
+
+        @keyframes fadeInContent {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .portada-container h1 {
+            color: #2d3748;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .portada-container h2 {
+            color: #2d5016;
+            font-size: 1.8em;
+            margin: 25px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .portada-container .info-section {
+            background: #f0f7ed;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+            border-left: 5px solid #4a7c2c;
+        }
+
+        .portada-container .info-item {
+            margin: 15px 0;
+            font-size: 1.1em;
+            color: #4a5568;
+        }
+
+        .portada-container .info-item strong {
+            color: #2d5016;
+            display: inline-block;
+            min-width: 120px;
+        }
+
+        .portada-container .btn-comenzar {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            color: white;
+            border: none;
+            padding: 18px 50px;
+            font-size: 1.3em;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 35px;
+            box-shadow: 0 10px 25px rgba(74, 124, 44, 0.4);
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .portada-container .btn-comenzar:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(74, 124, 44, 0.6);
+            animation: none;
+        }
+
+        .portada-container .btn-comenzar:active {
+            transform: translateY(-1px);
+        }
+
+        .portada-container .divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #4a7c2c, transparent);
+            margin: 30px 0;
+        }
+
+        @media (max-width: 768px) {
+            .portada-container {
+                padding: 30px 20px;
+            }
+
+            .portada-container h1 {
+                font-size: 1.1em;
+            }
+
+            .portada-container h2 {
+                font-size: 1.5em;
+            }
+
+            .portada-container .btn-comenzar {
+                padding: 15px 40px;
+                font-size: 1.1em;
+            }
+        }
+&lt;/style&gt;
+&lt;div class="portada-container"&gt;
+&lt;div class="logo-container"&gt;&lt;img src="{{context_path}}/20251111193026RGUFVR/logo_negro.png" alt="Universidad Nacional de Loja" title="Universidad Nacional de Loja"&gt;&lt;/div&gt;
+&lt;div class="content"&gt;
+&lt;h1&gt;&lt;strong&gt;Facultad de la Educación, el Arte y la Comunicación&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;Carrera de Pedagogía de las Ciencias Experimentales - Informática&lt;/strong&gt;&lt;/h1&gt;
+&lt;div class="divider"&gt;&lt;br&gt;&lt;/div&gt;
+&lt;h2&gt;🌿 &lt;strong&gt;Recurso Educativo Digital&lt;/strong&gt;&lt;/h2&gt;
+&lt;div class="info-section"&gt;
+&lt;div class="info-item"&gt;&lt;strong&gt;Tema:&lt;/strong&gt; La pérdida de la biodiversidad y la extinción de especies&lt;/div&gt;
+&lt;div class="info-item"&gt;&lt;strong&gt;Dirigido a:&lt;/strong&gt; Estudiantes de EGB&lt;/div&gt;
+&lt;div class="info-item"&gt;&lt;strong&gt;Modalidad:&lt;/strong&gt; Autoaprendizaje interactivo&lt;/div&gt;
+&lt;/div&gt;
+&lt;a href="exe-node:20251210221640FYISQV" class="btn-comenzar"&gt;COMENZAR 🚀&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251111193026RGUFVR","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;style&gt;\n        .portada-container {\n            background: white;\n            border-radius: 20px;\n            padding: 50px 40px;\n            max-width: 800px;\n            width: 100%;\n            margin: 20px auto;\n            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);\n            animation: fadeIn 1s ease-in;\n        }\n\n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(30px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .portada-container .logo-container {\n            text-align: center;\n            margin-bottom: 30px;\n            animation: slideDown 1.2s ease-out;\n        }\n\n        @keyframes slideDown {\n            from {\n                opacity: 0;\n                transform: translateY(-30px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .portada-container .logo-container img {\n            max-width: 100%;\n            height: auto;\n            transition: transform 0.3s ease;\n        }\n\n        .portada-container .logo-container img:hover {\n            transform: scale(1.02);\n        }\n\n        .portada-container .content {\n            text-align: center;\n            animation: fadeInContent 1.5s ease-in;\n        }\n\n        @keyframes fadeInContent {\n            from {\n                opacity: 0;\n            }\n            to {\n                opacity: 1;\n            }\n        }\n\n        .portada-container h1 {\n            color: #2d3748;\n            font-size: 1.3em;\n            margin-bottom: 10px;\n            line-height: 1.6;\n        }\n\n        .portada-container h2 {\n            color: #2d5016;\n            font-size: 1.8em;\n            margin: 25px 0;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            gap: 10px;\n        }\n\n        .portada-container .info-section {\n            background: #f0f7ed;\n            border-radius: 15px;\n            padding: 25px;\n            margin: 25px 0;\n            border-left: 5px solid #4a7c2c;\n        }\n\n        .portada-container .info-item {\n            margin: 15px 0;\n            font-size: 1.1em;\n            color: #4a5568;\n        }\n\n        .portada-container .info-item strong {\n            color: #2d5016;\n            display: inline-block;\n            min-width: 120px;\n        }\n\n        .portada-container .btn-comenzar {\n            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);\n            color: white;\n            border: none;\n            padding: 18px 50px;\n            font-size: 1.3em;\n            font-weight: bold;\n            border-radius: 50px;\n            cursor: pointer;\n            margin-top: 35px;\n            box-shadow: 0 10px 25px rgba(74, 124, 44, 0.4);\n            transition: all 0.3s ease;\n            animation: pulse 2s infinite;\n            text-decoration: none;\n            display: inline-block;\n        }\n\n        @keyframes pulse {\n            0%, 100% {\n                transform: scale(1);\n            }\n            50% {\n                transform: scale(1.05);\n            }\n        }\n\n        .portada-container .btn-comenzar:hover {\n            transform: translateY(-3px);\n            box-shadow: 0 15px 35px rgba(74, 124, 44, 0.6);\n            animation: none;\n        }\n\n        .portada-container .btn-comenzar:active {\n            transform: translateY(-1px);\n        }\n\n        .portada-container .divider {\n            height: 2px;\n            background: linear-gradient(90deg, transparent, #4a7c2c, transparent);\n            margin: 30px 0;\n        }\n\n        @media (max-width: 768px) {\n            .portada-container {\n                padding: 30px 20px;\n            }\n\n            .portada-container h1 {\n                font-size: 1.1em;\n            }\n\n            .portada-container h2 {\n                font-size: 1.5em;\n            }\n\n            .portada-container .btn-comenzar {\n                padding: 15px 40px;\n                font-size: 1.1em;\n            }\n        }\n&lt;/style&gt;\n&lt;div class=\"portada-container\"&gt;\n&lt;div class=\"logo-container\"&gt;&lt;img src=\"{{context_path}}/20251111193026RGUFVR/logo_negro.png\" alt=\"Universidad Nacional de Loja\" title=\"Universidad Nacional de Loja\" /&gt;&lt;/div&gt;\n&lt;div class=\"content\"&gt;\n&lt;h1&gt;&lt;strong&gt;Facultad de la Educación, el Arte y la Comunicación&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Carrera de Pedagogía de las Ciencias Experimentales - Informática&lt;/strong&gt;&lt;/h1&gt;\n&lt;div class=\"divider\"&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;h2&gt;🌿 &lt;strong&gt;Recurso Educativo Digital&lt;/strong&gt;&lt;/h2&gt;\n&lt;div class=\"info-section\"&gt;\n&lt;div class=\"info-item\"&gt;&lt;strong&gt;Tema:&lt;/strong&gt; La pérdida de la biodiversidad y la extinción de especies&lt;/div&gt;\n&lt;div class=\"info-item\"&gt;&lt;strong&gt;Dirigido a:&lt;/strong&gt; Estudiantes de EGB&lt;/div&gt;\n&lt;div class=\"info-item\"&gt;&lt;strong&gt;Modalidad:&lt;/strong&gt; Autoaprendizaje interactivo&lt;/div&gt;\n&lt;/div&gt;\n&lt;a href=\"exe-node:20251210221640FYISQV\" class=\"btn-comenzar\"&gt;COMENZAR 🚀&lt;/a&gt;&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure><odePagStructure><odePageId>20251210221640QZOHFW</odePageId><odeBlockId>20251210221640ONEGNJ</odeBlockId><blockName>Rúbrica</blockName><iconName/><odePagStructureOrder>2</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents/></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251210221640FSAYBU</odePageId><odeParentPageId/><pageName>🎯  Objetivo de aprendizaje</pageName><odeNavStructureOrder>2</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titlePage</key><value>🎯  Objetivo de aprendizaje</value></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251210221640FSAYBU</odePageId><odeBlockId>20251210221640EHYLWR</odeBlockId><blockName/><iconName>edited_explore</iconName><odePagStructureOrder>6</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251210221640FSAYBU</odePageId><odeBlockId>20251210221640EHYLWR</odeBlockId><odeIdeviceId>20251111193026SCIYMT</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;style&gt;
+        .objetivo-container {
+            background: white;
+            border-radius: 25px;
+            padding: 50px 40px;
+            max-width: 900px;
+            width: 100%;
+            margin: 20px auto;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .objetivo-container .header {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: slideDown 1.2s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .objetivo-container .header h1 {
+            color: #2d5016;
+            font-size: 2em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .objetivo-container .header .icon {
+            font-size: 1.3em;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .objetivo-container .divider {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #4a7c2c, transparent);
+            margin: 30px auto;
+            max-width: 200px;
+            border-radius: 2px;
+        }
+
+        .objetivo-container .objetivo-content {
+            background: linear-gradient(135deg, #f0f7ed 0%, #ffffff 100%);
+            border-radius: 20px;
+            padding: 35px;
+            border: 2px solid #c8e6c9;
+            box-shadow: 0 4px 15px rgba(74, 124, 44, 0.1);
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .objetivo-container .objetivo-text {
+            font-size: 1.2em;
+            line-height: 1.8;
+            color: #2d3748;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        .objetivo-container .imagen-container {
+            text-align: center;
+            margin-top: 35px;
+            animation: zoomIn 1.5s ease-out;
+        }
+
+        @keyframes zoomIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .objetivo-container .imagen-container img {
+            max-width: 300px;
+            height: auto;
+            transition: transform 0.4s ease;
+            filter: drop-shadow(0 10px 25px rgba(74, 124, 44, 0.2));
+        }
+
+        .objetivo-container .imagen-container img:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        .objetivo-container .objetivo-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.95em;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(74, 124, 44, 0.3);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .objetivo-container {
+                padding: 35px 25px;
+            }
+
+            .objetivo-container .header h1 {
+                font-size: 1.6em;
+            }
+
+            .objetivo-container .objetivo-text {
+                font-size: 1.05em;
+            }
+
+            .objetivo-container .imagen-container img {
+                max-width: 250px;
+            }
+        }
+&lt;/style&gt;
+&lt;div class="objetivo-container"&gt;
+&lt;div class="header"&gt;
+&lt;h1&gt;&lt;span class="icon"&gt;🎯&lt;/span&gt; &lt;strong&gt;Objetivo de Aprendizaje&lt;/strong&gt;&lt;/h1&gt;
+&lt;div class="divider"&gt;&lt;br&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="objetivo-content"&gt;
+&lt;div style="text-align: center;"&gt;&lt;span class="objetivo-badge"&gt;🌱 Al finalizar este recurso serás capaz de:&lt;/span&gt;&lt;/div&gt;
+&lt;p class="objetivo-text"&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p class="objetivo-text"&gt;&lt;strong&gt;&lt;img src="{{context_path}}/20251111193026SCIYMT/Captura_de_pantalla_2025-12-10_171410.png" title="animales" width="300" height="288" alt="animales"&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p class="objetivo-text"&gt;&lt;strong&gt;Reconocer cuáles son las causas de la pérdida de la biodiversidad y la extinción de las especies, y cómo ayudar a su prevención.&lt;/strong&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251111193026SCIYMT","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;style&gt;\n        .objetivo-container {\n            background: white;\n            border-radius: 25px;\n            padding: 50px 40px;\n            max-width: 900px;\n            width: 100%;\n            margin: 20px auto;\n            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);\n            animation: fadeInUp 1s ease-out;\n        }\n\n        @keyframes fadeInUp {\n            from {\n                opacity: 0;\n                transform: translateY(40px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .objetivo-container .header {\n            text-align: center;\n            margin-bottom: 40px;\n            animation: slideDown 1.2s ease-out;\n        }\n\n        @keyframes slideDown {\n            from {\n                opacity: 0;\n                transform: translateY(-20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .objetivo-container .header h1 {\n            color: #2d5016;\n            font-size: 2em;\n            margin-bottom: 15px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            gap: 12px;\n        }\n\n        .objetivo-container .header .icon {\n            font-size: 1.3em;\n            animation: bounce 2s infinite;\n        }\n\n        @keyframes bounce {\n            0%, 100% {\n                transform: translateY(0);\n            }\n            50% {\n                transform: translateY(-10px);\n            }\n        }\n\n        .objetivo-container .divider {\n            height: 3px;\n            background: linear-gradient(90deg, transparent, #4a7c2c, transparent);\n            margin: 30px auto;\n            max-width: 200px;\n            border-radius: 2px;\n        }\n\n        .objetivo-container .objetivo-content {\n            background: linear-gradient(135deg, #f0f7ed 0%, #ffffff 100%);\n            border-radius: 20px;\n            padding: 35px;\n            border: 2px solid #c8e6c9;\n            box-shadow: 0 4px 15px rgba(74, 124, 44, 0.1);\n            animation: fadeIn 1.5s ease-in;\n        }\n\n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n            }\n            to {\n                opacity: 1;\n            }\n        }\n\n        .objetivo-container .objetivo-text {\n            font-size: 1.2em;\n            line-height: 1.8;\n            color: #2d3748;\n            text-align: center;\n            margin-bottom: 30px;\n            font-weight: 500;\n        }\n\n        .objetivo-container .imagen-container {\n            text-align: center;\n            margin-top: 35px;\n            animation: zoomIn 1.5s ease-out;\n        }\n\n        @keyframes zoomIn {\n            from {\n                opacity: 0;\n                transform: scale(0.8);\n            }\n            to {\n                opacity: 1;\n                transform: scale(1);\n            }\n        }\n\n        .objetivo-container .imagen-container img {\n            max-width: 300px;\n            height: auto;\n            transition: transform 0.4s ease;\n            filter: drop-shadow(0 10px 25px rgba(74, 124, 44, 0.2));\n        }\n\n        .objetivo-container .imagen-container img:hover {\n            transform: scale(1.05) rotate(2deg);\n        }\n\n        .objetivo-container .objetivo-badge {\n            display: inline-block;\n            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);\n            color: white;\n            padding: 12px 30px;\n            border-radius: 50px;\n            font-weight: bold;\n            font-size: 0.95em;\n            margin-bottom: 25px;\n            box-shadow: 0 5px 15px rgba(74, 124, 44, 0.3);\n            animation: pulse 2s infinite;\n        }\n\n        @keyframes pulse {\n            0%, 100% {\n                transform: scale(1);\n            }\n            50% {\n                transform: scale(1.05);\n            }\n        }\n\n        @media (max-width: 768px) {\n            .objetivo-container {\n                padding: 35px 25px;\n            }\n\n            .objetivo-container .header h1 {\n                font-size: 1.6em;\n            }\n\n            .objetivo-container .objetivo-text {\n                font-size: 1.05em;\n            }\n\n            .objetivo-container .imagen-container img {\n                max-width: 250px;\n            }\n        }\n&lt;/style&gt;\n&lt;div class=\"objetivo-container\"&gt;\n&lt;div class=\"header\"&gt;\n&lt;h1&gt;&lt;span class=\"icon\"&gt;🎯&lt;/span&gt; &lt;strong&gt;Objetivo de Aprendizaje&lt;/strong&gt;&lt;/h1&gt;\n&lt;div class=\"divider\"&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"objetivo-content\"&gt;\n&lt;div style=\"text-align: center;\"&gt;&lt;span class=\"objetivo-badge\"&gt;🌱 Al finalizar este recurso serás capaz de:&lt;/span&gt;&lt;/div&gt;\n&lt;p class=\"objetivo-text\"&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p class=\"objetivo-text\"&gt;&lt;strong&gt;&lt;img src=\"{{context_path}}/20251111193026SCIYMT/Captura_de_pantalla_2025-12-10_171410.png\" title=\"animales\" width=\"300\" height=\"288\" alt=\"animales\" /&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p class=\"objetivo-text\"&gt;&lt;strong&gt;Reconocer cuáles son las causas de la pérdida de la biodiversidad y la extinción de las especies, y cómo ayudar a su prevención.&lt;/strong&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251210221640IXXLBS</odePageId><odeParentPageId/><pageName>📚  Contenidos</pageName><odeNavStructureOrder>3</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titlePage</key><value>📚  Contenidos</value></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251210221640IXXLBS</odePageId><odeBlockId>20251210221640HTIURO</odeBlockId><blockName>Introducción General del tema</blockName><iconName>description</iconName><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251210221640IXXLBS</odePageId><odeBlockId>20251210221640HTIURO</odeBlockId><odeIdeviceId>20251111193026KJOYNX</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;style&gt;
+        .contenido-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .contenido-container .header {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .contenido-container .header h1 {
+            color: #2d5016;
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .contenido-container .intro-text {
+            color: #2d3748;
+            font-size: 1.1em;
+            line-height: 1.8;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        .contenido-container .intro-subtitle {
+            color: #2d5016;
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .contenido-container .section-divider {
+            background: white;
+            border-radius: 15px;
+            padding: 30px 40px;
+            margin: 40px 0;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .contenido-container .section-divider h2 {
+            color: #2d5016;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            text-align: center;
+            border-bottom: 3px solid #4a7c2c;
+            padding-bottom: 15px;
+        }
+
+        .contenido-container .section-divider p {
+            color: #2d3748;
+            font-size: 1.05em;
+            line-height: 1.8;
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .contenido-container .acordeon-item {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .contenido-container .acordeon-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(74, 124, 44, 0.3);
+        }
+
+        .contenido-container .acordeon-header {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            color: white;
+            padding: 20px 25px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s ease;
+        }
+
+        .contenido-container .acordeon-header:hover {
+            background: linear-gradient(135deg, #1f3a0f 0%, #356320 100%);
+        }
+
+        .contenido-container .acordeon-header h3 {
+            font-size: 1.3em;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 0;
+        }
+
+        .contenido-container .acordeon-icon {
+            font-size: 1.5em;
+            transition: transform 0.3s ease;
+        }
+
+        .contenido-container .acordeon-item input[type="checkbox"] {
+            display: none;
+        }
+
+        .contenido-container .acordeon-item input[type="checkbox"]:checked ~ .acordeon-content {
+            max-height: 5000px;
+        }
+
+        .contenido-container .acordeon-item input[type="checkbox"]:checked ~ .acordeon-header .acordeon-icon {
+            transform: rotate(180deg);
+        }
+
+        .contenido-container .acordeon-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+
+        .contenido-container .acordeon-body {
+            padding: 30px 25px;
+            color: #2d3748;
+            line-height: 1.8;
+        }
+
+        .contenido-container .acordeon-body p {
+            margin-bottom: 15px;
+            font-size: 1.05em;
+            text-align: justify;
+        }
+
+        .contenido-container .acordeon-body ul {
+            margin: 20px 0 20px 25px;
+            list-style: none;
+        }
+
+        .contenido-container .acordeon-body li {
+            margin-bottom: 15px;
+            font-size: 1.05em;
+            line-height: 1.7;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .contenido-container .acordeon-body li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4a7c2c;
+            font-weight: bold;
+            font-size: 1.3em;
+        }
+
+        .contenido-container .acordeon-body strong {
+            color: #2d5016;
+        }
+
+        .contenido-container .highlight-box {
+            background: #f0f7ed;
+            border-left: 4px solid #4a7c2c;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .contenido-container .highlight-box h4 {
+            color: #2d5016;
+            margin-bottom: 12px;
+            font-size: 1.2em;
+        }
+
+        .contenido-container .highlight-box p {
+            margin-bottom: 0;
+        }
+
+        .contenido-container .action-card {
+            background: linear-gradient(135deg, #f0f7ed 0%, #e8f5e1 100%);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 5px solid #4a7c2c;
+        }
+
+        .contenido-container .action-card h4 {
+            color: #2d5016;
+            margin-bottom: 10px;
+            font-size: 1.15em;
+        }
+
+        .contenido-container .action-card p {
+            color: #2d3748;
+            font-size: 1em;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        .contenido-container .stats-box {
+            background: #fff9e6;
+            border: 2px solid #ffcc00;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .contenido-container .stats-box p {
+            margin-bottom: 0;
+        }
+
+        .contenido-container .stats-box strong {
+            color: #d97706;
+            font-size: 1.3em;
+        }
+
+        @media (max-width: 768px) {
+            .contenido-container .header {
+                padding: 25px 20px;
+            }
+
+            .contenido-container .header h1 {
+                font-size: 1.7em;
+            }
+
+            .contenido-container .intro-text {
+                font-size: 1em;
+            }
+
+            .contenido-container .acordeon-header h3 {
+                font-size: 1.1em;
+            }
+
+            .contenido-container .acordeon-body {
+                padding: 20px 18px;
+            }
+
+            .contenido-container .section-divider {
+                padding: 20px 25px;
+            }
+
+            .contenido-container .section-divider h2 {
+                font-size: 1.5em;
+            }
+        }
+&lt;/style&gt;
+&lt;div class="contenido-container"&gt;&lt;!-- Header con introducción --&gt;
+&lt;div class="header"&gt;
+&lt;h1&gt;&lt;strong&gt;¿Qué es la pérdida de la biodiversidad y por qué causa extinción de especies?&lt;/strong&gt;&lt;/h1&gt;
+&lt;p class="intro-text"&gt;La pérdida de biodiversidad es la disminución de la variedad de vida en la Tierra (genes, especies, ecosistemas) y causa extinción de especies porque actividades humanas como la destrucción de hábitats, la sobreexplotación, la contaminación, las especies invasoras y el cambio climático destruyen los ambientes y recursos, alteran el equilibrio natural y superan la capacidad de adaptación de las especies, llevándolas al colapso poblacional y, finalmente, a la extinción.&lt;/p&gt;
+&lt;p class="intro-subtitle"&gt;Principales causas de la pérdida de biodiversidad&lt;/p&gt;
+&lt;/div&gt;
+&lt;!-- SECCIÓN 1: CAUSAS --&gt; &lt;!-- Acordeón 1: Destrucción de hábitats --&gt;
+&lt;div class="acordeon-item"&gt;&lt;input type="checkbox" id="acordeon1"&gt;
+&lt;h3&gt;Destrucción de hábitats&lt;/h3&gt;
+&lt;label for="acordeon1" class="acordeon-header"&gt;&lt;span class="acordeon-icon"&gt;▼&lt;/span&gt; &lt;/label&gt;
+&lt;div class="acordeon-content"&gt;
+&lt;div class="acordeon-body"&gt;
+&lt;p&gt;La pérdida de biodiversidad ocurre principalmente cuando los ecosistemas naturales son destruidos para dar paso a actividades humanas como la agricultura, la ganadería o la expansión urbana. Al perder su hogar, muchas especies no pueden adaptarse a nuevos ambientes y terminan disminuyendo sus poblaciones o desapareciendo por completo.&lt;/p&gt;
+&lt;div class="highlight-box"&gt;
+&lt;h4&gt;Impacto global&lt;/h4&gt;
+&lt;p&gt;La expansión agrícola es responsable de casi el 90% de la deforestación mundial. Entre 2015 y 2019, se degradaron más de 100 millones de hectáreas de tierras productivas anualmente, afectando a 1,300 millones de personas.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Acordeón 2: Contaminación --&gt;
+&lt;div class="acordeon-item"&gt;&lt;input type="checkbox" id="acordeon2"&gt;
+&lt;h3&gt;Contaminación&lt;/h3&gt;
+&lt;label for="acordeon2" class="acordeon-header"&gt;&lt;span class="acordeon-icon"&gt;▼&lt;/span&gt; &lt;/label&gt;
+&lt;div class="acordeon-content"&gt;
+&lt;div class="acordeon-body"&gt;
+&lt;p&gt;La contaminación del aire, agua y suelo introduce sustancias tóxicas que afectan directamente a los seres vivos. Productos químicos, plásticos, pesticidas y derrames industriales dañan los ecosistemas, alteran la reproducción de especies y degradan la calidad del ambiente en el que viven.&lt;/p&gt;
+&lt;p&gt;No solo la contaminación química es dañina; la contaminación acústica y lumínica también afectan gravemente a la biodiversidad, alterando patrones de migración, reproducción y comportamiento de muchas especies.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Acordeón 3: Cambio climático --&gt;
+&lt;div class="acordeon-item"&gt;&lt;input type="checkbox" id="acordeon3"&gt;
+&lt;h3&gt;Cambio climático&lt;/h3&gt;
+&lt;label for="acordeon3" class="acordeon-header"&gt;&lt;span class="acordeon-icon"&gt;▼&lt;/span&gt; &lt;/label&gt;
+&lt;div class="acordeon-content"&gt;
+&lt;div class="acordeon-body"&gt;
+&lt;p&gt;El cambio climático modifica temperaturas, patrones de lluvia y eventos extremos, generando condiciones que muchas especies no pueden tolerar. Esto obliga a plantas y animales a desplazarse, adaptarse rápidamente o morir, reduciendo la diversidad de organismos en cada región.&lt;/p&gt;
+&lt;div class="highlight-box"&gt;
+&lt;h4&gt;Riesgos críticos&lt;/h4&gt;
+&lt;p&gt;Existe un grave riesgo de puntos de inflexión irreversibles, como la desaparición de arrecifes de coral, la extinción de la selva amazónica y la pérdida de las capas de hielo de Groenlandia y la Antártida occidental.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Acordeón 4: Sobreexplotación --&gt;
+&lt;div class="acordeon-item"&gt;&lt;input type="checkbox" id="acordeon4"&gt;
+&lt;h3&gt;Sobreexplotación&lt;/h3&gt;
+&lt;label for="acordeon4" class="acordeon-header"&gt;&lt;span class="acordeon-icon"&gt;▼&lt;/span&gt; &lt;/label&gt;
+&lt;div class="acordeon-content"&gt;
+&lt;div class="acordeon-body"&gt;
+&lt;p&gt;La caza, pesca y tala excesiva extraen recursos naturales más rápido de lo que pueden recuperarse. Cuando se saca demasiado de una especie o de un ecosistema, las poblaciones disminuyen drásticamente y pueden llegar a la extinción, afectando además a otras especies que dependen de ellas.&lt;/p&gt;
+&lt;p&gt;El consumo de recursos naturales a una velocidad mayor que su regeneración natural tiene un impacto directo sobre la flora y fauna del planeta, rompiendo cadenas alimentarias completas y provocando desequilibrios ecosistémicos.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Acordeón 5: Especies invasoras --&gt;
+&lt;div class="acordeon-item"&gt;&lt;input type="checkbox" id="acordeon5"&gt;
+&lt;h3&gt;Especies invasoras&lt;/h3&gt;
+&lt;label for="acordeon5" class="acordeon-header"&gt;&lt;span class="acordeon-icon"&gt;▼&lt;/span&gt; &lt;/label&gt;
+&lt;div class="acordeon-content"&gt;
+&lt;div class="acordeon-body"&gt;
+&lt;p&gt;Las especies invasoras son organismos que llegan a un ecosistema donde no existían antes, generalmente por acción humana. Estas especies suelen reproducirse rápido y competir con las especies nativas por alimento y espacio, provocando desequilibrios y la desaparición de organismos locales.&lt;/p&gt;
+&lt;div class="highlight-box"&gt;
+&lt;h4&gt;Segunda causa mundial&lt;/h4&gt;
+&lt;p&gt;Según el Programa de las Naciones Unidas para el Desarrollo (PNUD), las especies exóticas invasoras son la segunda causa de pérdida de biodiversidad en el mundo. Actúan como depredadores, compiten por recursos, introducen parásitos y enfermedades, siendo responsables del 12% de la pérdida de biodiversidad en Latinoamérica.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Acordeón 6: Fragmentación de ecosistemas --&gt;
+&lt;div class="acordeon-item"&gt;&lt;input type="checkbox" id="acordeon6"&gt;
+&lt;h3&gt;Fragmentación de ecosistemas&lt;/h3&gt;
+&lt;label for="acordeon6" class="acordeon-header"&gt;&lt;span class="acordeon-icon"&gt;▼&lt;/span&gt; &lt;/label&gt;
+&lt;div class="acordeon-content"&gt;
+&lt;div class="acordeon-body"&gt;
+&lt;p&gt;Cuando los hábitats se dividen en partes pequeñas por carreteras, ciudades o cultivos, las especies quedan aisladas. Esto dificulta su capacidad de moverse, reproducirse y encontrar recursos, lo que reduce la diversidad genética y aumenta el riesgo de extinción.&lt;/p&gt;
+&lt;p&gt;Las especies aisladas en fragmentos pequeños tienen menos posibilidades de encontrar pareja, alimento suficiente y refugio adecuado, lo que acelera su declive poblacional y eventual desaparición.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- SECCIÓN 2: CÓMO PODEMOS AYUDAR --&gt;
+&lt;div class="section-divider"&gt;
+&lt;h2&gt;¿Cómo podemos ayudar a detener la pérdida de biodiversidad?&lt;/h2&gt;
+&lt;p&gt;La conservación de la biodiversidad es una responsabilidad compartida que requiere acción tanto individual como colectiva. Aunque el problema es grande, cada acción cuenta y puede generar un impacto significativo. A continuación, te presentamos las principales estrategias y acciones que podemos implementar para proteger la vida en nuestro planeta.&lt;/p&gt;
+&lt;/div&gt;
+&lt;!-- Acordeón 7: Acciones Individuales --&gt;
+&lt;div class="acordeon-item"&gt;&lt;input type="checkbox" id="acordeon7"&gt;
+&lt;h3&gt;Acciones Individuales que Marcan la Diferencia&lt;/h3&gt;
+&lt;label for="acordeon7" class="acordeon-header"&gt;&lt;span class="acordeon-icon"&gt;▼&lt;/span&gt; &lt;/label&gt;
+&lt;div class="acordeon-content"&gt;
+&lt;div class="acordeon-body"&gt;
+&lt;p&gt;Cada persona tiene el poder de ser un agente de cambio. Las decisiones cotidianas que tomamos tienen un impacto directo en la biodiversidad. Aquí están las acciones más efectivas:&lt;/p&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;🍽️ Consumo Responsable de Alimentos&lt;/h4&gt;
+&lt;p&gt;Reduce el consumo de carne y productos de origen animal, ya que la producción de alimentos es responsable del 70% de la pérdida de biodiversidad en tierra firme. Opta por una dieta basada en frutas, verduras y productos locales de temporada. Evita el desperdicio de alimentos.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;🛍️ Compras Conscientes&lt;/h4&gt;
+&lt;p&gt;Elige productos con certificaciones sostenibles (FSC para madera, Fair Trade para comercio justo, productos orgánicos). Compra menos y piensa antes de adquirir algo nuevo. Espera 24-48 horas antes de realizar una compra impulsiva. Prioriza productos locales y de empresas con prácticas sostenibles.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;💧 Ahorro de Agua y Energía&lt;/h4&gt;
+&lt;p&gt;Reduce tu consumo de agua reparando fugas, cerrando grifos innecesarios y usando métodos de riego eficientes. Ahorra energía usando bombillas LED, electrodomésticos eficientes, aprovechando luz natural y desconectando aparatos en desuso.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;♻️ Reducir, Reutilizar y Reciclar&lt;/h4&gt;
+&lt;p&gt;Rechaza plásticos de un solo uso, utiliza productos reutilizables (botellas, bolsas, utensilios), separa correctamente tus residuos y participa en programas de reciclaje. Repara objetos en lugar de desecharlos.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;🚶 Transporte Sostenible&lt;/h4&gt;
+&lt;p&gt;Opta por caminar, usar bicicleta o transporte público siempre que sea posible. Reduce tu huella de carbono y contribuye a disminuir la contaminación del aire que afecta a los ecosistemas.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;🌱 No Introduzcas Especies Exóticas&lt;/h4&gt;
+&lt;p&gt;Evita liberar mascotas exóticas en la naturaleza y no transportes plantas o animales de un ecosistema a otro. Las especies invasoras son responsables del 12% de la pérdida de biodiversidad.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Acordeón 8: Acciones Comunitarias --&gt;
+&lt;div class="acordeon-item"&gt;&lt;input type="checkbox" id="acordeon8"&gt;
+&lt;h3&gt;Acciones Comunitarias y Participación Ciudadana&lt;/h3&gt;
+&lt;label for="acordeon8" class="acordeon-header"&gt;&lt;span class="acordeon-icon"&gt;▼&lt;/span&gt; &lt;/label&gt;
+&lt;div class="acordeon-content"&gt;
+&lt;div class="acordeon-body"&gt;
+&lt;p&gt;La acción colectiva multiplica el impacto individual. Participar en iniciativas comunitarias y exigir cambios políticos son fundamentales para lograr transformaciones reales:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Únete a organizaciones de conservación:&lt;/strong&gt; Apoya a ONGs como WWF, Greenpeace, o grupos locales mediante donaciones, voluntariado o difusión de su trabajo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Participa en actividades de restauración:&lt;/strong&gt; Involúcrate en jornadas de reforestación, limpieza de espacios naturales, recuperación de ríos y playas, o creación de jardines comunitarios.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Educación y sensibilización:&lt;/strong&gt; Comparte información sobre biodiversidad con familiares, amigos y comunidad. Organiza o asiste a charlas, talleres y eventos de concientización ambiental.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Denuncia actividades ilegales:&lt;/strong&gt; Reporta la caza furtiva, tala ilegal, contaminación de cuerpos de agua y tráfico de especies a las autoridades competentes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Participación política:&lt;/strong&gt; Exige a tus representantes políticos que implementen y cumplan leyes de protección ambiental. Vota por candidatos comprometidos con la conservación de la biodiversidad.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Crea espacios verdes urbanos:&lt;/strong&gt; Promueve la creación de parques, jardines verticales y azoteas verdes en tu comunidad. Los espacios verdes urbanos son cruciales para la biodiversidad en ciudades.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="highlight-box"&gt;
+&lt;h4&gt;Tu voz importa&lt;/h4&gt;
+&lt;p&gt;La acción ciudadana tiene un impacto significativo en las decisiones gubernamentales. Participa en consultas públicas, firma peticiones y utiliza redes sociales para promover la conservación.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Acordeón 9: Soluciones Globales --&gt;
+&lt;div class="acordeon-item"&gt;&lt;input type="checkbox" id="acordeon9"&gt;
+&lt;h3&gt;Soluciones Globales y Compromisos Internacionales&lt;/h3&gt;
+&lt;label for="acordeon9" class="acordeon-header"&gt;&lt;span class="acordeon-icon"&gt;▼&lt;/span&gt; &lt;/label&gt;
+&lt;div class="acordeon-content"&gt;
+&lt;div class="acordeon-body"&gt;
+&lt;p&gt;A nivel mundial, se están implementando estrategias coordinadas para detener y revertir la pérdida de biodiversidad. Conocer estos esfuerzos nos ayuda a entender el panorama global y apoyar iniciativas similares:&lt;/p&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;🎯 Marco Global de Biodiversidad Kunming-Montreal&lt;/h4&gt;
+&lt;p&gt;Adoptado en 2022, establece el compromiso de proteger el 30% de la tierra y el agua del planeta para 2030 (meta 30x30), restaurar el 30% de los ecosistemas degradados y reducir diez veces la tasa de extinción de especies para 2050.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;🏞️ Áreas Protegidas y Corredores Ecológicos&lt;/h4&gt;
+&lt;p&gt;La creación y ampliación de parques nacionales, reservas naturales y corredores verdes que conecten hábitats fragmentados es esencial. España, por ejemplo, tiene la mayor superficie de la Red Natura 2000 en Europa.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;🌳 Restauración de Ecosistemas&lt;/h4&gt;
+&lt;p&gt;Más de 30 gobiernos africanos se han comprometido a restaurar 100 millones de hectáreas de tierras degradadas para 2030. Brasil redujo la pérdida forestal en 36% en 2023 y Colombia en casi 50%, gracias a políticas de protección forestal más estrictas.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;🌊 Iniciativas Marinas&lt;/h4&gt;
+&lt;p&gt;La Gran Muralla Azul busca conservar y restaurar ecosistemas costeros (manglares, praderas marinas, arrecifes de coral) en 10 países africanos, creando millones de empleos sostenibles y capturando 100 millones de toneladas de CO₂.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;💰 Movilización de Recursos Financieros&lt;/h4&gt;
+&lt;p&gt;La meta es movilizar 200,000 millones de dólares anuales para 2030 para financiar la recuperación de la naturaleza. Se busca eliminar subsidios a actividades dañinas (deforestación, sobrepesca) y redirigirlos hacia conservación.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="action-card"&gt;
+&lt;h4&gt;🔬 Tecnología e Innovación&lt;/h4&gt;
+&lt;p&gt;Empresas innovadoras utilizan ADN ambiental para monitorear biodiversidad, tecnologías satelitales para detectar deforestación en tiempo real, y sistemas de inteligencia artificial para predecir y prevenir amenazas a especies.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Acordeón 10: Cambios Transformadores Necesarios --&gt;
+&lt;div class="acordeon-item"&gt;&lt;input type="checkbox" id="acordeon10"&gt;
+&lt;h3&gt;Cambios Transformadores para un Futuro Sostenible&lt;/h3&gt;
+&lt;label for="acordeon10" class="acordeon-header"&gt;&lt;span class="acordeon-icon"&gt;▼&lt;/span&gt; &lt;/label&gt;
+&lt;div class="acordeon-content"&gt;
+&lt;div class="acordeon-body"&gt;
+&lt;p&gt;Los expertos coinciden en que necesitamos cambios profundos en cómo vemos e interactuamos con la naturaleza. No basta con pequeños ajustes; se requiere una transformación fundamental:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Cambiar nuestra relación con la naturaleza:&lt;/strong&gt; Superar la visión de dominación sobre la naturaleza y reconocerla como parte integral de nuestra existencia y bienestar.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Producción y consumo sostenibles:&lt;/strong&gt; Transformar sistemas alimentarios, energéticos e industriales hacia modelos que respeten los límites planetarios y regeneren ecosistemas.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Economía circular:&lt;/strong&gt; Reducir drásticamente la extracción de recursos, priorizar la reutilización y el reciclaje, eliminar el concepto de "basura".&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reconocer conocimientos indígenas:&lt;/strong&gt; Los pueblos indígenas son guardianes fundamentales de la biodiversidad. Sus territorios albergan el 80% de la biodiversidad restante del planeta.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Integrar biodiversidad en todas las políticas:&lt;/strong&gt; Condicionar políticas de transporte, energía, industria, agricultura y turismo al objetivo de proteger la biodiversidad.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Justicia ambiental:&lt;/strong&gt; Asegurar que las soluciones consideren impactos sociales y no afecten desproporcionadamente a comunidades vulnerables.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Abordar crisis interconectadas:&lt;/strong&gt; Clima, biodiversidad, agua, alimentos y salud están relacionados y requieren soluciones coordinadas, no aisladas.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="highlight-box"&gt;
+&lt;h4&gt;⏰ Urgencia de Acción&lt;/h4&gt;
+&lt;p&gt;La ventana de oportunidad para detener y revertir la pérdida de biodiversidad se está cerrando rápidamente. Los expertos advierten que necesitamos acción transformadora urgente para evitar puntos de inflexión irreversibles en los ecosistemas globales.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="stats-box"&gt;
+&lt;p&gt;&lt;strong&gt;Dato esperanzador:&lt;/strong&gt; Si actuamos ahora con determinación, aún podemos detener la pérdida de biodiversidad y revertir el daño. Cada acción cuenta, desde las decisiones individuales hasta los compromisos globales.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Mensaje Final Motivador --&gt;
+&lt;div class="section-divider"&gt;
+&lt;h2&gt;Juntos Podemos Hacer la Diferencia&lt;/h2&gt;
+&lt;p&gt;La conservación de la biodiversidad no es solo responsabilidad de gobiernos y organizaciones; cada uno de nosotros tiene un papel fundamental que desempeñar. Nuestras decisiones diarias, desde lo que compramos hasta cómo nos transportamos, tienen un impacto directo en los ecosistemas del planeta.&lt;/p&gt;
+&lt;p&gt;No necesitas ser un científico o activista para contribuir. Pequeños cambios en tus hábitos cotidianos, multiplicados por millones de personas, pueden generar transformaciones significativas. Comienza hoy mismo eligiendo una o dos acciones de las mencionadas anteriormente y comprométete a implementarlas.&lt;/p&gt;
+&lt;p style="text-align: center; font-size: 1.2em; margin-top: 20px;"&gt;&lt;strong&gt;Recuerda: La biodiversidad nos sostiene a todos. Al protegerla, nos protegemos a nosotros mismos y a las futuras generaciones. ¡El momento de actuar es ahora!&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251111193026KJOYNX","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;style&gt;\n        .contenido-container {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 20px;\n            animation: fadeIn 0.8s ease-out;\n        }\n\n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .contenido-container .header {\n            background: white;\n            border-radius: 15px;\n            padding: 40px;\n            margin-bottom: 30px;\n            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);\n        }\n\n        .contenido-container .header h1 {\n            color: #2d5016;\n            font-size: 2.2em;\n            margin-bottom: 20px;\n            text-align: center;\n        }\n\n        .contenido-container .intro-text {\n            color: #2d3748;\n            font-size: 1.1em;\n            line-height: 1.8;\n            text-align: justify;\n            margin-bottom: 20px;\n        }\n\n        .contenido-container .intro-subtitle {\n            color: #2d5016;\n            font-size: 1.3em;\n            font-weight: bold;\n            margin-top: 30px;\n            margin-bottom: 15px;\n            text-align: center;\n        }\n\n        .contenido-container .section-divider {\n            background: white;\n            border-radius: 15px;\n            padding: 30px 40px;\n            margin: 40px 0;\n            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);\n        }\n\n        .contenido-container .section-divider h2 {\n            color: #2d5016;\n            font-size: 1.8em;\n            margin-bottom: 20px;\n            text-align: center;\n            border-bottom: 3px solid #4a7c2c;\n            padding-bottom: 15px;\n        }\n\n        .contenido-container .section-divider p {\n            color: #2d3748;\n            font-size: 1.05em;\n            line-height: 1.8;\n            text-align: justify;\n            margin-bottom: 15px;\n        }\n\n        .contenido-container .acordeon-item {\n            background: white;\n            border-radius: 12px;\n            margin-bottom: 15px;\n            overflow: hidden;\n            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);\n            transition: all 0.3s ease;\n        }\n\n        .contenido-container .acordeon-item:hover {\n            transform: translateY(-2px);\n            box-shadow: 0 6px 20px rgba(74, 124, 44, 0.3);\n        }\n\n        .contenido-container .acordeon-header {\n            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);\n            color: white;\n            padding: 20px 25px;\n            cursor: pointer;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            transition: background 0.3s ease;\n        }\n\n        .contenido-container .acordeon-header:hover {\n            background: linear-gradient(135deg, #1f3a0f 0%, #356320 100%);\n        }\n\n        .contenido-container .acordeon-header h3 {\n            font-size: 1.3em;\n            display: flex;\n            align-items: center;\n            gap: 12px;\n            margin: 0;\n        }\n\n        .contenido-container .acordeon-icon {\n            font-size: 1.5em;\n            transition: transform 0.3s ease;\n        }\n\n        .contenido-container .acordeon-item input[type=\"checkbox\"] {\n            display: none;\n        }\n\n        .contenido-container .acordeon-item input[type=\"checkbox\"]:checked ~ .acordeon-content {\n            max-height: 5000px;\n        }\n\n        .contenido-container .acordeon-item input[type=\"checkbox\"]:checked ~ .acordeon-header .acordeon-icon {\n            transform: rotate(180deg);\n        }\n\n        .contenido-container .acordeon-content {\n            max-height: 0;\n            overflow: hidden;\n            transition: max-height 0.4s ease;\n        }\n\n        .contenido-container .acordeon-body {\n            padding: 30px 25px;\n            color: #2d3748;\n            line-height: 1.8;\n        }\n\n        .contenido-container .acordeon-body p {\n            margin-bottom: 15px;\n            font-size: 1.05em;\n            text-align: justify;\n        }\n\n        .contenido-container .acordeon-body ul {\n            margin: 20px 0 20px 25px;\n            list-style: none;\n        }\n\n        .contenido-container .acordeon-body li {\n            margin-bottom: 15px;\n            font-size: 1.05em;\n            line-height: 1.7;\n            padding-left: 30px;\n            position: relative;\n        }\n\n        .contenido-container .acordeon-body li:before {\n            content: \"✓\";\n            position: absolute;\n            left: 0;\n            color: #4a7c2c;\n            font-weight: bold;\n            font-size: 1.3em;\n        }\n\n        .contenido-container .acordeon-body strong {\n            color: #2d5016;\n        }\n\n        .contenido-container .highlight-box {\n            background: #f0f7ed;\n            border-left: 4px solid #4a7c2c;\n            padding: 20px;\n            margin: 20px 0;\n            border-radius: 8px;\n        }\n\n        .contenido-container .highlight-box h4 {\n            color: #2d5016;\n            margin-bottom: 12px;\n            font-size: 1.2em;\n        }\n\n        .contenido-container .highlight-box p {\n            margin-bottom: 0;\n        }\n\n        .contenido-container .action-card {\n            background: linear-gradient(135deg, #f0f7ed 0%, #e8f5e1 100%);\n            border-radius: 10px;\n            padding: 20px;\n            margin: 15px 0;\n            border-left: 5px solid #4a7c2c;\n        }\n\n        .contenido-container .action-card h4 {\n            color: #2d5016;\n            margin-bottom: 10px;\n            font-size: 1.15em;\n        }\n\n        .contenido-container .action-card p {\n            color: #2d3748;\n            font-size: 1em;\n            line-height: 1.6;\n            margin-bottom: 0;\n        }\n\n        .contenido-container .stats-box {\n            background: #fff9e6;\n            border: 2px solid #ffcc00;\n            border-radius: 10px;\n            padding: 20px;\n            margin: 20px 0;\n            text-align: center;\n        }\n\n        .contenido-container .stats-box p {\n            margin-bottom: 0;\n        }\n\n        .contenido-container .stats-box strong {\n            color: #d97706;\n            font-size: 1.3em;\n        }\n\n        @media (max-width: 768px) {\n            .contenido-container .header {\n                padding: 25px 20px;\n            }\n\n            .contenido-container .header h1 {\n                font-size: 1.7em;\n            }\n\n            .contenido-container .intro-text {\n                font-size: 1em;\n            }\n\n            .contenido-container .acordeon-header h3 {\n                font-size: 1.1em;\n            }\n\n            .contenido-container .acordeon-body {\n                padding: 20px 18px;\n            }\n\n            .contenido-container .section-divider {\n                padding: 20px 25px;\n            }\n\n            .contenido-container .section-divider h2 {\n                font-size: 1.5em;\n            }\n        }\n&lt;/style&gt;\n&lt;div class=\"contenido-container\"&gt;&lt;!-- Header con introducción --&gt;\n&lt;div class=\"header\"&gt;\n&lt;h1&gt;&lt;strong&gt;¿Qué es la pérdida de la biodiversidad y por qué causa extinción de especies?&lt;/strong&gt;&lt;/h1&gt;\n&lt;p class=\"intro-text\"&gt;La pérdida de biodiversidad es la disminución de la variedad de vida en la Tierra (genes, especies, ecosistemas) y causa extinción de especies porque actividades humanas como la destrucción de hábitats, la sobreexplotación, la contaminación, las especies invasoras y el cambio climático destruyen los ambientes y recursos, alteran el equilibrio natural y superan la capacidad de adaptación de las especies, llevándolas al colapso poblacional y, finalmente, a la extinción.&lt;/p&gt;\n&lt;p class=\"intro-subtitle\"&gt;Principales causas de la pérdida de biodiversidad&lt;/p&gt;\n&lt;/div&gt;\n&lt;!-- SECCIÓN 1: CAUSAS --&gt; &lt;!-- Acordeón 1: Destrucción de hábitats --&gt;\n&lt;div class=\"acordeon-item\"&gt;&lt;input type=\"checkbox\" id=\"acordeon1\" /&gt;\n&lt;h3&gt;Destrucción de hábitats&lt;/h3&gt;\n&lt;label for=\"acordeon1\" class=\"acordeon-header\"&gt;&lt;span class=\"acordeon-icon\"&gt;▼&lt;/span&gt; &lt;/label&gt;\n&lt;div class=\"acordeon-content\"&gt;\n&lt;div class=\"acordeon-body\"&gt;\n&lt;p&gt;La pérdida de biodiversidad ocurre principalmente cuando los ecosistemas naturales son destruidos para dar paso a actividades humanas como la agricultura, la ganadería o la expansión urbana. Al perder su hogar, muchas especies no pueden adaptarse a nuevos ambientes y terminan disminuyendo sus poblaciones o desapareciendo por completo.&lt;/p&gt;\n&lt;div class=\"highlight-box\"&gt;\n&lt;h4&gt;Impacto global&lt;/h4&gt;\n&lt;p&gt;La expansión agrícola es responsable de casi el 90% de la deforestación mundial. Entre 2015 y 2019, se degradaron más de 100 millones de hectáreas de tierras productivas anualmente, afectando a 1,300 millones de personas.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Acordeón 2: Contaminación --&gt;\n&lt;div class=\"acordeon-item\"&gt;&lt;input type=\"checkbox\" id=\"acordeon2\" /&gt;\n&lt;h3&gt;Contaminación&lt;/h3&gt;\n&lt;label for=\"acordeon2\" class=\"acordeon-header\"&gt;&lt;span class=\"acordeon-icon\"&gt;▼&lt;/span&gt; &lt;/label&gt;\n&lt;div class=\"acordeon-content\"&gt;\n&lt;div class=\"acordeon-body\"&gt;\n&lt;p&gt;La contaminación del aire, agua y suelo introduce sustancias tóxicas que afectan directamente a los seres vivos. Productos químicos, plásticos, pesticidas y derrames industriales dañan los ecosistemas, alteran la reproducción de especies y degradan la calidad del ambiente en el que viven.&lt;/p&gt;\n&lt;p&gt;No solo la contaminación química es dañina; la contaminación acústica y lumínica también afectan gravemente a la biodiversidad, alterando patrones de migración, reproducción y comportamiento de muchas especies.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Acordeón 3: Cambio climático --&gt;\n&lt;div class=\"acordeon-item\"&gt;&lt;input type=\"checkbox\" id=\"acordeon3\" /&gt;\n&lt;h3&gt;Cambio climático&lt;/h3&gt;\n&lt;label for=\"acordeon3\" class=\"acordeon-header\"&gt;&lt;span class=\"acordeon-icon\"&gt;▼&lt;/span&gt; &lt;/label&gt;\n&lt;div class=\"acordeon-content\"&gt;\n&lt;div class=\"acordeon-body\"&gt;\n&lt;p&gt;El cambio climático modifica temperaturas, patrones de lluvia y eventos extremos, generando condiciones que muchas especies no pueden tolerar. Esto obliga a plantas y animales a desplazarse, adaptarse rápidamente o morir, reduciendo la diversidad de organismos en cada región.&lt;/p&gt;\n&lt;div class=\"highlight-box\"&gt;\n&lt;h4&gt;Riesgos críticos&lt;/h4&gt;\n&lt;p&gt;Existe un grave riesgo de puntos de inflexión irreversibles, como la desaparición de arrecifes de coral, la extinción de la selva amazónica y la pérdida de las capas de hielo de Groenlandia y la Antártida occidental.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Acordeón 4: Sobreexplotación --&gt;\n&lt;div class=\"acordeon-item\"&gt;&lt;input type=\"checkbox\" id=\"acordeon4\" /&gt;\n&lt;h3&gt;Sobreexplotación&lt;/h3&gt;\n&lt;label for=\"acordeon4\" class=\"acordeon-header\"&gt;&lt;span class=\"acordeon-icon\"&gt;▼&lt;/span&gt; &lt;/label&gt;\n&lt;div class=\"acordeon-content\"&gt;\n&lt;div class=\"acordeon-body\"&gt;\n&lt;p&gt;La caza, pesca y tala excesiva extraen recursos naturales más rápido de lo que pueden recuperarse. Cuando se saca demasiado de una especie o de un ecosistema, las poblaciones disminuyen drásticamente y pueden llegar a la extinción, afectando además a otras especies que dependen de ellas.&lt;/p&gt;\n&lt;p&gt;El consumo de recursos naturales a una velocidad mayor que su regeneración natural tiene un impacto directo sobre la flora y fauna del planeta, rompiendo cadenas alimentarias completas y provocando desequilibrios ecosistémicos.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Acordeón 5: Especies invasoras --&gt;\n&lt;div class=\"acordeon-item\"&gt;&lt;input type=\"checkbox\" id=\"acordeon5\" /&gt;\n&lt;h3&gt;Especies invasoras&lt;/h3&gt;\n&lt;label for=\"acordeon5\" class=\"acordeon-header\"&gt;&lt;span class=\"acordeon-icon\"&gt;▼&lt;/span&gt; &lt;/label&gt;\n&lt;div class=\"acordeon-content\"&gt;\n&lt;div class=\"acordeon-body\"&gt;\n&lt;p&gt;Las especies invasoras son organismos que llegan a un ecosistema donde no existían antes, generalmente por acción humana. Estas especies suelen reproducirse rápido y competir con las especies nativas por alimento y espacio, provocando desequilibrios y la desaparición de organismos locales.&lt;/p&gt;\n&lt;div class=\"highlight-box\"&gt;\n&lt;h4&gt;Segunda causa mundial&lt;/h4&gt;\n&lt;p&gt;Según el Programa de las Naciones Unidas para el Desarrollo (PNUD), las especies exóticas invasoras son la segunda causa de pérdida de biodiversidad en el mundo. Actúan como depredadores, compiten por recursos, introducen parásitos y enfermedades, siendo responsables del 12% de la pérdida de biodiversidad en Latinoamérica.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Acordeón 6: Fragmentación de ecosistemas --&gt;\n&lt;div class=\"acordeon-item\"&gt;&lt;input type=\"checkbox\" id=\"acordeon6\" /&gt;\n&lt;h3&gt;Fragmentación de ecosistemas&lt;/h3&gt;\n&lt;label for=\"acordeon6\" class=\"acordeon-header\"&gt;&lt;span class=\"acordeon-icon\"&gt;▼&lt;/span&gt; &lt;/label&gt;\n&lt;div class=\"acordeon-content\"&gt;\n&lt;div class=\"acordeon-body\"&gt;\n&lt;p&gt;Cuando los hábitats se dividen en partes pequeñas por carreteras, ciudades o cultivos, las especies quedan aisladas. Esto dificulta su capacidad de moverse, reproducirse y encontrar recursos, lo que reduce la diversidad genética y aumenta el riesgo de extinción.&lt;/p&gt;\n&lt;p&gt;Las especies aisladas en fragmentos pequeños tienen menos posibilidades de encontrar pareja, alimento suficiente y refugio adecuado, lo que acelera su declive poblacional y eventual desaparición.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- SECCIÓN 2: CÓMO PODEMOS AYUDAR --&gt;\n&lt;div class=\"section-divider\"&gt;\n&lt;h2&gt;¿Cómo podemos ayudar a detener la pérdida de biodiversidad?&lt;/h2&gt;\n&lt;p&gt;La conservación de la biodiversidad es una responsabilidad compartida que requiere acción tanto individual como colectiva. Aunque el problema es grande, cada acción cuenta y puede generar un impacto significativo. A continuación, te presentamos las principales estrategias y acciones que podemos implementar para proteger la vida en nuestro planeta.&lt;/p&gt;\n&lt;/div&gt;\n&lt;!-- Acordeón 7: Acciones Individuales --&gt;\n&lt;div class=\"acordeon-item\"&gt;&lt;input type=\"checkbox\" id=\"acordeon7\" /&gt;\n&lt;h3&gt;Acciones Individuales que Marcan la Diferencia&lt;/h3&gt;\n&lt;label for=\"acordeon7\" class=\"acordeon-header\"&gt;&lt;span class=\"acordeon-icon\"&gt;▼&lt;/span&gt; &lt;/label&gt;\n&lt;div class=\"acordeon-content\"&gt;\n&lt;div class=\"acordeon-body\"&gt;\n&lt;p&gt;Cada persona tiene el poder de ser un agente de cambio. Las decisiones cotidianas que tomamos tienen un impacto directo en la biodiversidad. Aquí están las acciones más efectivas:&lt;/p&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;🍽️ Consumo Responsable de Alimentos&lt;/h4&gt;\n&lt;p&gt;Reduce el consumo de carne y productos de origen animal, ya que la producción de alimentos es responsable del 70% de la pérdida de biodiversidad en tierra firme. Opta por una dieta basada en frutas, verduras y productos locales de temporada. Evita el desperdicio de alimentos.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;🛍️ Compras Conscientes&lt;/h4&gt;\n&lt;p&gt;Elige productos con certificaciones sostenibles (FSC para madera, Fair Trade para comercio justo, productos orgánicos). Compra menos y piensa antes de adquirir algo nuevo. Espera 24-48 horas antes de realizar una compra impulsiva. Prioriza productos locales y de empresas con prácticas sostenibles.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;💧 Ahorro de Agua y Energía&lt;/h4&gt;\n&lt;p&gt;Reduce tu consumo de agua reparando fugas, cerrando grifos innecesarios y usando métodos de riego eficientes. Ahorra energía usando bombillas LED, electrodomésticos eficientes, aprovechando luz natural y desconectando aparatos en desuso.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;♻️ Reducir, Reutilizar y Reciclar&lt;/h4&gt;\n&lt;p&gt;Rechaza plásticos de un solo uso, utiliza productos reutilizables (botellas, bolsas, utensilios), separa correctamente tus residuos y participa en programas de reciclaje. Repara objetos en lugar de desecharlos.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;🚶 Transporte Sostenible&lt;/h4&gt;\n&lt;p&gt;Opta por caminar, usar bicicleta o transporte público siempre que sea posible. Reduce tu huella de carbono y contribuye a disminuir la contaminación del aire que afecta a los ecosistemas.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;🌱 No Introduzcas Especies Exóticas&lt;/h4&gt;\n&lt;p&gt;Evita liberar mascotas exóticas en la naturaleza y no transportes plantas o animales de un ecosistema a otro. Las especies invasoras son responsables del 12% de la pérdida de biodiversidad.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Acordeón 8: Acciones Comunitarias --&gt;\n&lt;div class=\"acordeon-item\"&gt;&lt;input type=\"checkbox\" id=\"acordeon8\" /&gt;\n&lt;h3&gt;Acciones Comunitarias y Participación Ciudadana&lt;/h3&gt;\n&lt;label for=\"acordeon8\" class=\"acordeon-header\"&gt;&lt;span class=\"acordeon-icon\"&gt;▼&lt;/span&gt; &lt;/label&gt;\n&lt;div class=\"acordeon-content\"&gt;\n&lt;div class=\"acordeon-body\"&gt;\n&lt;p&gt;La acción colectiva multiplica el impacto individual. Participar en iniciativas comunitarias y exigir cambios políticos son fundamentales para lograr transformaciones reales:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Únete a organizaciones de conservación:&lt;/strong&gt; Apoya a ONGs como WWF, Greenpeace, o grupos locales mediante donaciones, voluntariado o difusión de su trabajo.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Participa en actividades de restauración:&lt;/strong&gt; Involúcrate en jornadas de reforestación, limpieza de espacios naturales, recuperación de ríos y playas, o creación de jardines comunitarios.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Educación y sensibilización:&lt;/strong&gt; Comparte información sobre biodiversidad con familiares, amigos y comunidad. Organiza o asiste a charlas, talleres y eventos de concientización ambiental.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Denuncia actividades ilegales:&lt;/strong&gt; Reporta la caza furtiva, tala ilegal, contaminación de cuerpos de agua y tráfico de especies a las autoridades competentes.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Participación política:&lt;/strong&gt; Exige a tus representantes políticos que implementen y cumplan leyes de protección ambiental. Vota por candidatos comprometidos con la conservación de la biodiversidad.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Crea espacios verdes urbanos:&lt;/strong&gt; Promueve la creación de parques, jardines verticales y azoteas verdes en tu comunidad. Los espacios verdes urbanos son cruciales para la biodiversidad en ciudades.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"highlight-box\"&gt;\n&lt;h4&gt;Tu voz importa&lt;/h4&gt;\n&lt;p&gt;La acción ciudadana tiene un impacto significativo en las decisiones gubernamentales. Participa en consultas públicas, firma peticiones y utiliza redes sociales para promover la conservación.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Acordeón 9: Soluciones Globales --&gt;\n&lt;div class=\"acordeon-item\"&gt;&lt;input type=\"checkbox\" id=\"acordeon9\" /&gt;\n&lt;h3&gt;Soluciones Globales y Compromisos Internacionales&lt;/h3&gt;\n&lt;label for=\"acordeon9\" class=\"acordeon-header\"&gt;&lt;span class=\"acordeon-icon\"&gt;▼&lt;/span&gt; &lt;/label&gt;\n&lt;div class=\"acordeon-content\"&gt;\n&lt;div class=\"acordeon-body\"&gt;\n&lt;p&gt;A nivel mundial, se están implementando estrategias coordinadas para detener y revertir la pérdida de biodiversidad. Conocer estos esfuerzos nos ayuda a entender el panorama global y apoyar iniciativas similares:&lt;/p&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;🎯 Marco Global de Biodiversidad Kunming-Montreal&lt;/h4&gt;\n&lt;p&gt;Adoptado en 2022, establece el compromiso de proteger el 30% de la tierra y el agua del planeta para 2030 (meta 30x30), restaurar el 30% de los ecosistemas degradados y reducir diez veces la tasa de extinción de especies para 2050.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;🏞️ Áreas Protegidas y Corredores Ecológicos&lt;/h4&gt;\n&lt;p&gt;La creación y ampliación de parques nacionales, reservas naturales y corredores verdes que conecten hábitats fragmentados es esencial. España, por ejemplo, tiene la mayor superficie de la Red Natura 2000 en Europa.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;🌳 Restauración de Ecosistemas&lt;/h4&gt;\n&lt;p&gt;Más de 30 gobiernos africanos se han comprometido a restaurar 100 millones de hectáreas de tierras degradadas para 2030. Brasil redujo la pérdida forestal en 36% en 2023 y Colombia en casi 50%, gracias a políticas de protección forestal más estrictas.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;🌊 Iniciativas Marinas&lt;/h4&gt;\n&lt;p&gt;La Gran Muralla Azul busca conservar y restaurar ecosistemas costeros (manglares, praderas marinas, arrecifes de coral) en 10 países africanos, creando millones de empleos sostenibles y capturando 100 millones de toneladas de CO₂.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;💰 Movilización de Recursos Financieros&lt;/h4&gt;\n&lt;p&gt;La meta es movilizar 200,000 millones de dólares anuales para 2030 para financiar la recuperación de la naturaleza. Se busca eliminar subsidios a actividades dañinas (deforestación, sobrepesca) y redirigirlos hacia conservación.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"action-card\"&gt;\n&lt;h4&gt;🔬 Tecnología e Innovación&lt;/h4&gt;\n&lt;p&gt;Empresas innovadoras utilizan ADN ambiental para monitorear biodiversidad, tecnologías satelitales para detectar deforestación en tiempo real, y sistemas de inteligencia artificial para predecir y prevenir amenazas a especies.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Acordeón 10: Cambios Transformadores Necesarios --&gt;\n&lt;div class=\"acordeon-item\"&gt;&lt;input type=\"checkbox\" id=\"acordeon10\" /&gt;\n&lt;h3&gt;Cambios Transformadores para un Futuro Sostenible&lt;/h3&gt;\n&lt;label for=\"acordeon10\" class=\"acordeon-header\"&gt;&lt;span class=\"acordeon-icon\"&gt;▼&lt;/span&gt; &lt;/label&gt;\n&lt;div class=\"acordeon-content\"&gt;\n&lt;div class=\"acordeon-body\"&gt;\n&lt;p&gt;Los expertos coinciden en que necesitamos cambios profundos en cómo vemos e interactuamos con la naturaleza. No basta con pequeños ajustes; se requiere una transformación fundamental:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Cambiar nuestra relación con la naturaleza:&lt;/strong&gt; Superar la visión de dominación sobre la naturaleza y reconocerla como parte integral de nuestra existencia y bienestar.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Producción y consumo sostenibles:&lt;/strong&gt; Transformar sistemas alimentarios, energéticos e industriales hacia modelos que respeten los límites planetarios y regeneren ecosistemas.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Economía circular:&lt;/strong&gt; Reducir drásticamente la extracción de recursos, priorizar la reutilización y el reciclaje, eliminar el concepto de \"basura\".&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Reconocer conocimientos indígenas:&lt;/strong&gt; Los pueblos indígenas son guardianes fundamentales de la biodiversidad. Sus territorios albergan el 80% de la biodiversidad restante del planeta.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Integrar biodiversidad en todas las políticas:&lt;/strong&gt; Condicionar políticas de transporte, energía, industria, agricultura y turismo al objetivo de proteger la biodiversidad.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Justicia ambiental:&lt;/strong&gt; Asegurar que las soluciones consideren impactos sociales y no afecten desproporcionadamente a comunidades vulnerables.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Abordar crisis interconectadas:&lt;/strong&gt; Clima, biodiversidad, agua, alimentos y salud están relacionados y requieren soluciones coordinadas, no aisladas.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"highlight-box\"&gt;\n&lt;h4&gt;⏰ Urgencia de Acción&lt;/h4&gt;\n&lt;p&gt;La ventana de oportunidad para detener y revertir la pérdida de biodiversidad se está cerrando rápidamente. Los expertos advierten que necesitamos acción transformadora urgente para evitar puntos de inflexión irreversibles en los ecosistemas globales.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"stats-box\"&gt;\n&lt;p&gt;&lt;strong&gt;Dato esperanzador:&lt;/strong&gt; Si actuamos ahora con determinación, aún podemos detener la pérdida de biodiversidad y revertir el daño. Cada acción cuenta, desde las decisiones individuales hasta los compromisos globales.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Mensaje Final Motivador --&gt;\n&lt;div class=\"section-divider\"&gt;\n&lt;h2&gt;Juntos Podemos Hacer la Diferencia&lt;/h2&gt;\n&lt;p&gt;La conservación de la biodiversidad no es solo responsabilidad de gobiernos y organizaciones; cada uno de nosotros tiene un papel fundamental que desempeñar. Nuestras decisiones diarias, desde lo que compramos hasta cómo nos transportamos, tienen un impacto directo en los ecosistemas del planeta.&lt;/p&gt;\n&lt;p&gt;No necesitas ser un científico o activista para contribuir. Pequeños cambios en tus hábitos cotidianos, multiplicados por millones de personas, pueden generar transformaciones significativas. Comienza hoy mismo eligiendo una o dos acciones de las mencionadas anteriormente y comprométete a implementarlas.&lt;/p&gt;\n&lt;p style=\"text-align: center; font-size: 1.2em; margin-top: 20px;\"&gt;&lt;strong&gt;Recuerda: La biodiversidad nos sostiene a todos. Al protegerla, nos protegemos a nosotros mismos y a las futuras generaciones. ¡El momento de actuar es ahora! &lt;/strong&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure><odePagStructure><odePageId>20251210221640IXXLBS</odePageId><odeBlockId>20251210221640TEOZFI</odeBlockId><blockName>Actividad</blockName><iconName>edit_note</iconName><odePagStructureOrder>2</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251210221640IXXLBS</odePageId><odeBlockId>20251210221640TEOZFI</odeBlockId><odeIdeviceId>20251120204206210TQY</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;style&gt;
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            animation: fadeIn 0.6s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .container .header {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            padding: 30px;
+            text-align: center;
+            color: white;
+            animation: slideDown 0.8s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+            }
+            to {
+                transform: translateY(0);
+            }
+        }
+
+        .container .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            color: white;
+        }
+
+        .container .header p {
+            font-size: 1.2em;
+            font-weight: 300;
+            opacity: 0.95;
+        }
+
+        .container .content {
+            padding: 40px;
+        }
+
+        .container .instructions {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(45, 80, 22, 0.3);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.02);
+            }
+        }
+
+        .container .instructions h2 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+        }
+
+        .container .instructions h2::before {
+            content: "📋";
+            font-size: 1.2em;
+        }
+
+        .container .instructions p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .container .activity-frame {
+            border: 3px solid #4a7c2c;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(74, 124, 44, 0.2);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .container iframe {
+            display: block;
+            border: none;
+            width: 100%;
+            min-height: 350px;
+        }
+
+        @media (max-width: 768px) {
+            .container .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .container .content {
+                padding: 20px;
+            }
+
+            .container .instructions {
+                padding: 15px 20px;
+            }
+
+            .container iframe {
+                height: 400px;
+            }
+        }
+&lt;/style&gt;
+&lt;div class="container"&gt;
+&lt;div class="header"&gt;
+&lt;h1&gt;Actividad 1&lt;/h1&gt;
+&lt;/div&gt;
+&lt;div class="content"&gt;
+&lt;div class="instructions"&gt;
+&lt;h2&gt;Lee las instrucciones&lt;/h2&gt;
+&lt;p&gt;Completa la actividad interactiva a continuación siguiendo las indicaciones que se presentan en pantalla.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="activity-frame"&gt;&lt;iframe src="{{context_path}}/20251120204206210TQY/1..html"&gt;&lt;/iframe&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251120204206210TQY","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;style&gt;\n        .container {\n            max-width: 1000px;\n            margin: 20px auto;\n            background: white;\n            border-radius: 15px;\n            box-shadow: 0 10px 30px rgba(0,0,0,0.1);\n            overflow: hidden;\n            animation: fadeIn 0.6s ease-in;\n        }\n\n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .container .header {\n            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);\n            padding: 30px;\n            text-align: center;\n            color: white;\n            animation: slideDown 0.8s ease-out;\n        }\n\n        @keyframes slideDown {\n            from {\n                transform: translateY(-100%);\n            }\n            to {\n                transform: translateY(0);\n            }\n        }\n\n        .container .header h1 {\n            font-size: 2.5em;\n            margin-bottom: 10px;\n            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);\n            color: white;\n        }\n\n        .container .header p {\n            font-size: 1.2em;\n            font-weight: 300;\n            opacity: 0.95;\n        }\n\n        .container .content {\n            padding: 40px;\n        }\n\n        .container .instructions {\n            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);\n            color: white;\n            padding: 20px 30px;\n            border-radius: 10px;\n            margin-bottom: 30px;\n            box-shadow: 0 5px 15px rgba(45, 80, 22, 0.3);\n            animation: pulse 2s ease-in-out infinite;\n        }\n\n        @keyframes pulse {\n            0%, 100% {\n                transform: scale(1);\n            }\n            50% {\n                transform: scale(1.02);\n            }\n        }\n\n        .container .instructions h2 {\n            font-size: 1.5em;\n            margin-bottom: 10px;\n            display: flex;\n            align-items: center;\n            gap: 10px;\n            color: white;\n        }\n\n        .container .instructions h2::before {\n            content: \"📋\";\n            font-size: 1.2em;\n        }\n\n        .container .instructions p {\n            font-size: 1.1em;\n            line-height: 1.6;\n            opacity: 0.95;\n        }\n\n        .container .activity-frame {\n            border: 3px solid #4a7c2c;\n            border-radius: 10px;\n            overflow: hidden;\n            box-shadow: 0 8px 20px rgba(74, 124, 44, 0.2);\n            animation: fadeInUp 1s ease-out;\n        }\n\n        @keyframes fadeInUp {\n            from {\n                opacity: 0;\n                transform: translateY(30px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .container iframe {\n            display: block;\n            border: none;\n            width: 100%;\n            min-height: 350px;\n        }\n\n        @media (max-width: 768px) {\n            .container .header h1 {\n                font-size: 1.8em;\n            }\n            \n            .container .content {\n                padding: 20px;\n            }\n\n            .container .instructions {\n                padding: 15px 20px;\n            }\n\n            .container iframe {\n                height: 400px;\n            }\n        }\n&lt;/style&gt;\n&lt;div class=\"container\"&gt;\n&lt;div class=\"header\"&gt;\n&lt;h1&gt;Actividad 1&lt;/h1&gt;\n&lt;/div&gt;\n&lt;div class=\"content\"&gt;\n&lt;div class=\"instructions\"&gt;\n&lt;h2&gt;Lee las instrucciones&lt;/h2&gt;\n&lt;p&gt;Completa la actividad interactiva a continuación siguiendo las indicaciones que se presentan en pantalla.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"activity-frame\"&gt;&lt;iframe src=\"{{context_path}}/20251120204206210TQY/1..html\"&gt;&lt;/iframe&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure><odePagStructure><odePageId>20251210221640IXXLBS</odePageId><odeBlockId>20251210221640PBJYMK</odeBlockId><blockName>Actividad</blockName><iconName>edit_note</iconName><odePagStructureOrder>3</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251210221640IXXLBS</odePageId><odeBlockId>20251210221640PBJYMK</odeBlockId><odeIdeviceId>20251125200242942O9K</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+&lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            animation: fadeIn 0.6s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 30px;
+            text-align: center;
+            color: white;
+            animation: slideDown 0.8s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+            }
+            to {
+                transform: translateY(0);
+            }
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            font-weight: 300;
+            opacity: 0.95;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .instructions {
+            background: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(124, 58, 237, 0.3);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.02);
+            }
+        }
+
+        .instructions h2 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .instructions h2::before {
+            content: "🎴";
+            font-size: 1.2em;
+        }
+
+        .instructions p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .activity-frame {
+            border: 3px solid #7c3aed;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(124, 58, 237, 0.2);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        iframe {
+            display: block;
+            border: none;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+
+            .instructions {
+                padding: 15px 20px;
+            }
+
+            iframe {
+                width: 100% !important;
+                height: 600px !important;
+            }
+        }
+    &lt;/style&gt;
+&lt;div class="container"&gt;
+&lt;div class="header"&gt;
+&lt;h1&gt;Actividad 2&lt;/h1&gt;
+&lt;p&gt;Empareja conceptos y ejemplos&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="content"&gt;
+&lt;div class="instructions"&gt;
+&lt;h2&gt;Lee las instrucciones&lt;/h2&gt;
+&lt;/div&gt;
+&lt;div class="activity-frame"&gt;&lt;iframe width="1200" height="500" style="border: none; overflow: hidden;" src="{{context_path}}/20251125200242942O9K/2..html"&gt;&lt;/iframe&gt;&lt;br&gt;&lt;br&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251125200242942O9K","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;p&gt;&lt;br /&gt;&lt;/p&gt;\n&lt;style&gt;\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);\n            padding: 20px;\n            min-height: 100vh;\n        }\n\n        .container {\n            max-width: 1300px;\n            margin: 0 auto;\n            background: white;\n            border-radius: 15px;\n            box-shadow: 0 10px 30px rgba(0,0,0,0.1);\n            overflow: hidden;\n            animation: fadeIn 0.6s ease-in;\n        }\n\n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .header {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            padding: 30px;\n            text-align: center;\n            color: white;\n            animation: slideDown 0.8s ease-out;\n        }\n\n        @keyframes slideDown {\n            from {\n                transform: translateY(-100%);\n            }\n            to {\n                transform: translateY(0);\n            }\n        }\n\n        .header h1 {\n            font-size: 2.5em;\n            margin-bottom: 10px;\n            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);\n        }\n\n        .header p {\n            font-size: 1.2em;\n            font-weight: 300;\n            opacity: 0.95;\n        }\n\n        .content {\n            padding: 40px;\n        }\n\n        .instructions {\n            background: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);\n            color: white;\n            padding: 20px 30px;\n            border-radius: 10px;\n            margin-bottom: 30px;\n            box-shadow: 0 5px 15px rgba(124, 58, 237, 0.3);\n            animation: pulse 2s ease-in-out infinite;\n        }\n\n        @keyframes pulse {\n            0%, 100% {\n                transform: scale(1);\n            }\n            50% {\n                transform: scale(1.02);\n            }\n        }\n\n        .instructions h2 {\n            font-size: 1.5em;\n            margin-bottom: 10px;\n            display: flex;\n            align-items: center;\n            gap: 10px;\n        }\n\n        .instructions h2::before {\n            content: \"🎴\";\n            font-size: 1.2em;\n        }\n\n        .instructions p {\n            font-size: 1.1em;\n            line-height: 1.6;\n            opacity: 0.95;\n        }\n\n        .activity-frame {\n            border: 3px solid #7c3aed;\n            border-radius: 10px;\n            overflow: hidden;\n            box-shadow: 0 8px 20px rgba(124, 58, 237, 0.2);\n            animation: fadeInUp 1s ease-out;\n        }\n\n        @keyframes fadeInUp {\n            from {\n                opacity: 0;\n                transform: translateY(30px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        iframe {\n            display: block;\n            border: none;\n        }\n\n        @media (max-width: 768px) {\n            .header h1 {\n                font-size: 1.8em;\n            }\n            \n            .content {\n                padding: 20px;\n            }\n\n            .instructions {\n                padding: 15px 20px;\n            }\n\n            iframe {\n                width: 100% !important;\n                height: 600px !important;\n            }\n        }\n    &lt;/style&gt;\n&lt;div class=\"container\"&gt;\n&lt;div class=\"header\"&gt;\n&lt;h1&gt;Actividad 2&lt;/h1&gt;\n&lt;p&gt;Empareja conceptos y ejemplos&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"content\"&gt;\n&lt;div class=\"instructions\"&gt;\n&lt;h2&gt;Lee las instrucciones&lt;/h2&gt;\n&lt;/div&gt;\n&lt;div class=\"activity-frame\"&gt;&lt;iframe width=\"1200\" height=\"500\" style=\"border: none; overflow: hidden;\" src=\"{{context_path}}/20251125200242942O9K/2..html\"&gt;&lt;/iframe&gt;&lt;br /&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure><odePagStructure><odePageId>20251210221640IXXLBS</odePageId><odeBlockId>20251210221640EGBFEO</odeBlockId><blockName>Evaluación</blockName><iconName>checklist_rtl</iconName><odePagStructureOrder>4</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251210221640IXXLBS</odePageId><odeBlockId>20251210221640EGBFEO</odeBlockId><odeIdeviceId>20251111224215191KZI</odeIdeviceId><odeIdeviceTypeName>form</odeIdeviceTypeName><htmlView>&lt;div class="exe-form-container"&gt;&lt;div class="game-evaluation-ids js-hidden" data-id="20251111224215191KZI" data-evaluationb="false" data-evaluationid="20251111193026YVTJCR"&gt;&lt;/div&gt;
+
+            &lt;div id="frmMainContainer-20251111224215191KZI" class="form-IDevice" data-id="20251111224215191KZI"&gt;
+                &lt;div class="form-Data js-hidden"&gt;{}&lt;/div&gt;
+                &lt;div class="form-instructions"&gt;&lt;p&gt;&lt;strong&gt;Instrucciones generales:&lt;br /&gt;&lt;/strong&gt;Lee atentamente cada una de las preguntas antes de responder. Selecciona o escribe la respuesta correcta según el tipo de ítem ¡Mucho éxito!&lt;/p&gt;&lt;/div&gt;
+                &lt;div class="FRMP-GameScoreBoard" style="display:none;"&gt;
+                    &lt;div&gt;
+                        &lt;strong&gt;&lt;span class="sr-av"&gt;Tiempo por pregunta:&lt;/span&gt;&lt;/strong&gt;
+                        &lt;span id="frmPTime-20251111224215191KZI"&gt;00:00&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="FRMP-StartGame" id="frmStartGameDiv-20251111224215191KZI" style="display:none;"&gt;
+                      &lt;button  id="frmStartGame-20251111224215191KZI" type="button" class="btn btn-primary"&gt;Pulse aquí para empezar&lt;/button&gt;
+                &lt;/div&gt;
+                &lt;div class="form-body" id="frmBody-20251111224215191KZI" style="display:block;"&gt;
+                    &lt;div class="FRMP-Questions"&gt;
+                        &lt;div id="form-questions-20251111224215191KZI" &gt; &lt;/div&gt;
+                        &lt;div id="frmCover-20251111224215191KZI" class="FRMP-Cover"&gt; &lt;/div&gt;
+                    &lt;/div&gt;
+                    
+                    &lt;div id="resultsContainer-20251111224215191KZI" class="form-results-container inline"&gt;
+                        &lt;div id="form-score-20251111224215191KZI" class="score-text"&gt;Puntuación.&lt;/div&gt;
+                        &lt;div id="form-result-test-20251111224215191KZI" class="score-text phrase-score"&gt;&lt;/div&gt;
+                    &lt;/div&gt;
+                    &lt;div class="form-buttons-container inline"&gt;
+                        &lt;input id="form-button-check-20251111224215191KZI" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="20251111224215191KZI" data-pass-rate="" /&gt;
+                        &lt;input id="form-button-reset-20251111224215191KZI" type="button" value="Reiniciar"
+                            data-id="20251111224215191KZI" class="btn btn-primary"  style="display:none" /&gt;
+                        &lt;input id="form-button-show-answers-20251111224215191KZI" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="20251111224215191KZI" style="display: " /&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="Games-BottonContainer"&gt;
+                    &lt;div class="Games-GetScore"&gt;
+                        &lt;input id="frmPSendScore-20251111224215191KZI" type="button" value="Guardar la puntuación" class="feedbackbutton Games-SendScore" style="display:none"/&gt; &lt;span class="Games-RepeatActivity"&gt;&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="form-instructions"&gt;&lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class="questionsMedia" style="display:none"&gt;&lt;/div&gt;
+            
+            &lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251111224215191KZI","evaluation":false,"evaluationID":"20251111193026YVTJCR","repeatActivity":true,"isScorm":0,"textButtonScorm":"Guardar la puntuación","weighted":100,"msgs":{"msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgYouScore":"Tu puntuación es","msgScore":"Puntuación","msgWeight":"Weight","msgYouLastScore":"La última puntuación guardada es","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgActityComply":"Ya ha realizado esta actividad.","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgTypeGame":"Formulario","msgStartGame":"Pulse aquí para empezar","msgTime":"Tiempo por pregunta","msgSaveScore":"Guardar la puntuación","msgResult":"Resultado","msgCheck":"Comprobar","msgReset":"Reiniciar","msgShowAnswers":"Mostrar respuestas","msgTestResultPass":"¡Felicidades! Has pasado la prueba","msgTestResultNotPass":"Lo siento. Has fallado la prueba","msgTrueFalseHelp":"Di si la afirmación es verdadera o falsa","msgDropdownHelp":"Elige la respuesta correcta entre las opciones propuestas","msgFillHelp":"Rellena los espacios en blanco con la palabra apropiada","msgSingleSelectionHelp":"Opción múltiple con solo una respuesta correcta","msgMultipleSelectionHelp":"Opción múltiple con varias respuestas correctas","msgPlayStart":"Pulse aquí para empezar","msgTrue":"Verdadero","msgFalse":"Falso","msgNext":"Siguiente","msgPrevious":"Anterior"},"id":"20251111224215191KZI","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"&lt;p&gt;&lt;strong&gt;Instrucciones generales:&lt;br /&gt;&lt;/strong&gt;Lee atentamente cada una de las preguntas antes de responder. Selecciona o escribe la respuesta correcta según el tipo de ítem ¡Mucho éxito!&lt;/p&gt;","questionsData":[{"activityType":"selection","selectionType":"multiple","baseText":"&lt;p&gt;&lt;strong&gt;¿Cuál es la principal causa de pérdida de biodiversidad en tierra firme según el contenido?&lt;/strong&gt;&lt;/p&gt;","answers":[[false,"El cambio climático"],[true," La producción de alimentos y agricultura (70%)"],[false,"Las especies invasoras"],[false,"La contaminación por plásticos"]]},{"activityType":"true-false","baseText":"&lt;p&gt;&lt;strong&gt;Según el Marco Global de Biodiversidad Kunming-Montreal adoptado en 2022, que en 2030 se compromenten a proteger un 30% del agua y de la tierra&lt;/strong&gt;&lt;/p&gt;","answer":"1"},{"activityType":"selection","selectionType":"single","baseText":"&lt;p&gt;&lt;strong&gt;¿En qué porcentaje han disminuido las poblaciones de fauna silvestre en los últimos 50 años?&lt;/strong&gt;&lt;/p&gt;","answers":[[false,"45%"],[false,"58%"],[true,"73%"],[false,"85%"]]},{"activityType":"selection","selectionType":"single","baseText":"&lt;p&gt;&lt;strong&gt;¿Qué porcentaje de la biodiversidad restante del planeta se encuentra en territorios de pueblos indígenas?&lt;/strong&gt;&lt;/p&gt;","answers":[[false,"50%"],[false,"65%"],[true,"80%"],[false,"90%"]]}],"passRate":5,"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251210221640RNMZDD</odePageId><odeParentPageId/><pageName>👥Créditos del recurso</pageName><odeNavStructureOrder>4</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titlePage</key><value>👥Créditos del recurso</value></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251210221640RNMZDD</odePageId><odeBlockId>20251210221640LRMECP</odeBlockId><blockName/><iconName>pairs</iconName><odePagStructureOrder>24</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251210221640RNMZDD</odePageId><odeBlockId>20251210221640LRMECP</odeBlockId><odeIdeviceId>20251111193026LXTUEA</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;div class="exe-text"&gt;
+&lt;p&gt;&lt;img src="{{context_path}}/20251111193026LXTUEA/logo_unl.png" width="500" height="161" alt="imagen" style="display: block; margin-left: auto; margin-right: auto;"&gt;&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;em&gt;&lt;strong&gt;Nombre del recurso: &lt;/strong&gt;Salva el Planeta&lt;/em&gt;&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;em&gt;&lt;strong&gt;Facultad:&amp;nbsp;&lt;/strong&gt;&lt;/em&gt;&lt;em&gt;Facultad de la Educación, el Arte y la Comunicación&lt;/em&gt;&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;em&gt;&lt;strong&gt;Carrera:&amp;nbsp;&lt;/strong&gt;&lt;/em&gt;&lt;em&gt;Pedagogía de las Ciencias Experimentales - Informática&lt;/em&gt;&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;em&gt;&lt;strong&gt;Dirigido a:&amp;nbsp;&lt;/strong&gt;&lt;/em&gt;&lt;em&gt;Estudiantes de EGB&lt;/em&gt;&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;em&gt;&lt;strong&gt;Descripción: &lt;/strong&gt;Este recurso educativo digital está diseñado para brindar a los estudiantes una comprensión sólida y estructurada del concepto de biodiversidad y las razones de porque esta se esta perdiendo y causando la extinción de especies.&lt;/em&gt;&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;em&gt;&lt;strong&gt;Elaborado por:&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;Ronaldo Lenin Piedra Vega&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;strong&gt;Institución Educativa:&amp;nbsp;&lt;/strong&gt;&lt;em&gt;Estudiantes de la carrera de Pedagogía de las Ciencias Experimentales - Informática&lt;/em&gt;&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;em&gt;Universidad Nacional de Loja&lt;/em&gt;&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;em&gt;&lt;strong&gt;Asesor académico:&amp;nbsp;&lt;/strong&gt;&lt;/em&gt;&lt;em&gt;Lic. Juan Pablo Moncayo. Mgs&lt;/em&gt;&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;em&gt;&lt;strong&gt;Fecha de elaboración: &lt;/strong&gt;Diciembre&lt;/em&gt;&lt;em&gt;&amp;nbsp;de 2025&lt;/em&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251111193026LXTUEA","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;div class=\"exe-text\"&gt;\n&lt;p&gt;&lt;img src=\"{{context_path}}/20251111193026LXTUEA/logo_unl.png\" width=\"500\" height=\"161\" alt=\"imagen\" style=\"display: block; margin-left: auto; margin-right: auto;\" /&gt;&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;em&gt;&lt;strong&gt;Nombre del recurso: &lt;/strong&gt;Salva el Planeta&lt;/em&gt;&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;em&gt;&lt;strong&gt;Facultad: &lt;/strong&gt;&lt;/em&gt;&lt;em&gt;Facultad de la Educación, el Arte y la Comunicación&lt;/em&gt;&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;em&gt;&lt;strong&gt;Carrera: &lt;/strong&gt;&lt;/em&gt;&lt;em&gt;Pedagogía de las Ciencias Experimentales - Informática&lt;/em&gt;&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;em&gt;&lt;strong&gt;Dirigido a: &lt;/strong&gt;&lt;/em&gt;&lt;em&gt;Estudiantes de EGB&lt;/em&gt;&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;em&gt;&lt;strong&gt;Descripción: &lt;/strong&gt;Este recurso educativo digital está diseñado para brindar a los estudiantes una comprensión sólida y estructurada del concepto de biodiversidad y las razones de porque esta se esta perdiendo y causando la extinción de especies.&lt;/em&gt;&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;em&gt;&lt;strong&gt;Elaborado por:&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;Ronaldo Lenin Piedra Vega&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;strong&gt;Institución Educativa: &lt;/strong&gt;&lt;em&gt;Estudiantes de la carrera de Pedagogía de las Ciencias Experimentales - Informática&lt;/em&gt;&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;em&gt;Universidad Nacional de Loja&lt;/em&gt;&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;em&gt;&lt;strong&gt;Asesor académico: &lt;/strong&gt;&lt;/em&gt;&lt;em&gt;Lic. Juan Pablo Moncayo. Mgs&lt;/em&gt;&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;em&gt;&lt;strong&gt;Fecha de elaboración: &lt;/strong&gt;Diciembre&lt;/em&gt;&lt;em&gt; de 2025&lt;/em&gt;&lt;/p&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251210221640GZQSPZ</odePageId><odeParentPageId/><pageName>📘Bibliografía</pageName><odeNavStructureOrder>5</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titleNode</key><value>📘Bibliografía</value></odeNavStructureProperty><odeNavStructureProperty><key>titleHtml</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>editableInPage</key><value>false</value></odeNavStructureProperty><odeNavStructureProperty><key>titlePage</key><value>📘Bibliografía</value></odeNavStructureProperty><odeNavStructureProperty><key>visibility</key><value>true</value></odeNavStructureProperty><odeNavStructureProperty><key>description</key><value/></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251210221640GZQSPZ</odePageId><odeBlockId>20251210221640PUOAYO</odeBlockId><blockName>Texto</blockName><iconName/><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251210221640GZQSPZ</odePageId><odeBlockId>20251210221640PUOAYO</odeBlockId><odeIdeviceId>20251201095350588RJ3</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;style&gt;
+        .bibliografia-container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .bibliografia-container .header {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            padding: 40px;
+            text-align: center;
+            color: white;
+        }
+
+        .bibliografia-container .header h1 {
+            font-size: 2.5em;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            color: white;
+            margin: 0;
+        }
+
+        .bibliografia-container .content {
+            padding: 50px 60px;
+            line-height: 2;
+        }
+
+        .bibliografia-container .referencia {
+            margin-bottom: 1.5em;
+            text-align: left;
+            padding-left: 0.5in;
+            text-indent: -0.5in;
+            font-size: 12pt;
+            color: #2d3748;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .bibliografia-container .referencia a {
+            color: #2d5016;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .bibliografia-container .referencia a:hover {
+            text-decoration: underline;
+            color: #4a7c2c;
+        }
+
+        @media (max-width: 768px) {
+            .bibliografia-container .content {
+                padding: 30px 25px;
+            }
+
+            .bibliografia-container .header h1 {
+                font-size: 1.8em;
+            }
+
+            .bibliografia-container .referencia {
+                font-size: 11pt;
+                padding-left: 0.4in;
+                text-indent: -0.4in;
+            }
+        }
+&lt;/style&gt;
+&lt;div class="bibliografia-container"&gt;
+&lt;div class="header"&gt;
+&lt;h1&gt;Bibliografía&lt;/h1&gt;
+&lt;/div&gt;
+&lt;div class="content"&gt;
+&lt;div class="referencia"&gt;Fundación Aquae. (2021, 22 septiembre). Las causas de la pérdida de biodiversidad - Fundación Aquae. &lt;a href="https://www.fundacionaquae.org/wiki/causas-perdida-biodiversidad/" target="_blank" rel="noopener"&gt;https://www.fundacionaquae.org/wiki/causas-perdida-biodiversidad/&lt;/a&gt;&lt;/div&gt;
+&lt;div class="referencia"&gt;Programa de las Naciones Unidas para el Desarrollo. (2024). Biodiversidad y crisis climática: Por qué debemos actuar ahora. &lt;a href="https://www.undp.org" target="_blank" rel="noopener"&gt;https://www.undp.org&lt;/a&gt;&lt;/div&gt;
+&lt;div class="referencia"&gt;Convención sobre la Diversidad Biológica. (2022). Marco Global de Biodiversidad Kunming-Montreal. &lt;a href="https://www.cbd.int" target="_blank" rel="noopener"&gt;https://www.cbd.int&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251201095350588RJ3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;style&gt;\n        .bibliografia-container {\n            max-width: 900px;\n            margin: 20px auto;\n            background: white;\n            border-radius: 15px;\n            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);\n            overflow: hidden;\n            animation: fadeIn 0.8s ease-out;\n        }\n\n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .bibliografia-container .header {\n            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);\n            padding: 40px;\n            text-align: center;\n            color: white;\n        }\n\n        .bibliografia-container .header h1 {\n            font-size: 2.5em;\n            font-weight: bold;\n            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);\n            color: white;\n            margin: 0;\n        }\n\n        .bibliografia-container .content {\n            padding: 50px 60px;\n            line-height: 2;\n        }\n\n        .bibliografia-container .referencia {\n            margin-bottom: 1.5em;\n            text-align: left;\n            padding-left: 0.5in;\n            text-indent: -0.5in;\n            font-size: 12pt;\n            color: #2d3748;\n            font-family: 'Times New Roman', Times, serif;\n        }\n\n        .bibliografia-container .referencia a {\n            color: #2d5016;\n            text-decoration: none;\n            word-break: break-all;\n        }\n\n        .bibliografia-container .referencia a:hover {\n            text-decoration: underline;\n            color: #4a7c2c;\n        }\n\n        @media (max-width: 768px) {\n            .bibliografia-container .content {\n                padding: 30px 25px;\n            }\n\n            .bibliografia-container .header h1 {\n                font-size: 1.8em;\n            }\n\n            .bibliografia-container .referencia {\n                font-size: 11pt;\n                padding-left: 0.4in;\n                text-indent: -0.4in;\n            }\n        }\n&lt;/style&gt;\n&lt;div class=\"bibliografia-container\"&gt;\n&lt;div class=\"header\"&gt;\n&lt;h1&gt;Bibliografía&lt;/h1&gt;\n&lt;/div&gt;\n&lt;div class=\"content\"&gt;\n&lt;div class=\"referencia\"&gt;Fundación Aquae. (2021, 22 septiembre). Las causas de la pérdida de biodiversidad - Fundación Aquae. &lt;a href=\"https://www.fundacionaquae.org/wiki/causas-perdida-biodiversidad/\" target=\"_blank\" rel=\"noopener\"&gt;https://www.fundacionaquae.org/wiki/causas-perdida-biodiversidad/&lt;/a&gt;&lt;/div&gt;\n&lt;div class=\"referencia\"&gt;Programa de las Naciones Unidas para el Desarrollo. (2024). Biodiversidad y crisis climática: Por qué debemos actuar ahora. &lt;a href=\"https://www.undp.org\" target=\"_blank\" rel=\"noopener\"&gt;https://www.undp.org&lt;/a&gt;&lt;/div&gt;\n&lt;div class=\"referencia\"&gt;Convención sobre la Diversidad Biológica. (2022). Marco Global de Biodiversidad Kunming-Montreal. &lt;a href=\"https://www.cbd.int\" target=\"_blank\" rel=\"noopener\"&gt;https://www.cbd.int&lt;/a&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251210221640HXMNQZ</odePageId><odeParentPageId/><pageName>📥Descarga recurso</pageName><odeNavStructureOrder>6</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titleNode</key><value>📥Descarga recurso</value></odeNavStructureProperty><odeNavStructureProperty><key>titleHtml</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>editableInPage</key><value>false</value></odeNavStructureProperty><odeNavStructureProperty><key>titlePage</key><value>📥Descarga recurso</value></odeNavStructureProperty><odeNavStructureProperty><key>visibility</key><value>true</value></odeNavStructureProperty><odeNavStructureProperty><key>description</key><value/></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251210221640HXMNQZ</odePageId><odeBlockId>20251210221640TNTFSE</odeBlockId><blockName>Descargar el archivo fuente</blockName><iconName/><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251210221640HXMNQZ</odePageId><odeBlockId>20251210221640TNTFSE</odeBlockId><odeIdeviceId>20251210165524013TGF</odeIdeviceId><odeIdeviceTypeName>download-source-file</odeIdeviceTypeName><htmlView>&lt;div class="exe-download-package-instructions"&gt;&lt;table class="exe-table exe-package-info"&gt;&lt;caption&gt;Información general sobre este recurso educativo&lt;/caption&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;th&gt;Título&lt;/th&gt;
+&lt;td&gt;Salva el Planeta&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Descripción&lt;/th&gt;
+&lt;td&gt;Recurso educativo creado con la finalidad de que los estudiantes que hagan uso de el puedan aprender sobre todo lo que conlleva la biodiversidad y su perdida y como ayudar al planeta&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Autoría&lt;/th&gt;
+&lt;td&gt;Ronaldo Piedra&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Licencia&lt;/th&gt;
+&lt;td&gt;creative commons: attribution - share alike 4.0&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p style="text-align: center;"&gt;Este contenido fue creado con &lt;a href="http://exelearning.net/"&gt;eXeLearning&lt;/a&gt;, el editor libre y de fuente abierta diseñado para crear recursos educativos.&lt;/p&gt;&lt;/div&gt;&lt;p class="exe-download-package-link"&gt;&lt;a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;"&gt;Descargar el archivo .elpx&lt;/a&gt;&lt;/p&gt;</htmlView><jsonProperties/><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251210221640FYISQV</odePageId><odeParentPageId>20251210221640QZOHFW</odeParentPageId><pageName>📝 Menú</pageName><odeNavStructureOrder>1</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titleNode</key><value>📝 Menú</value></odeNavStructureProperty><odeNavStructureProperty><key>titleHtml</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>editableInPage</key><value>false</value></odeNavStructureProperty><odeNavStructureProperty><key>titlePage</key><value>📝 Menú</value></odeNavStructureProperty><odeNavStructureProperty><key>visibility</key><value>true</value></odeNavStructureProperty><odeNavStructureProperty><key>description</key><value/></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251210221640FYISQV</odePageId><odeBlockId>20251210221640MFCMYV</odeBlockId><blockName>Texto</blockName><iconName/><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251210221640FYISQV</odePageId><odeBlockId>20251210221640MFCMYV</odeBlockId><odeIdeviceId>20251201095807903OHH</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;style&gt;
+        .menu-container {
+            max-width: 500px;
+            width: 100%;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            animation: fadeIn 0.8s ease-out;
+            margin: 20px auto;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .menu-container .menu-header {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            padding: 30px;
+            text-align: center;
+            color: white;
+        }
+
+        .menu-container .menu-header h1 {
+            font-size: 2em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            color: white;
+            margin: 0;
+        }
+
+        .menu-container .menu-items {
+            padding: 20px;
+        }
+
+        .menu-container .menu-item {
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            padding: 18px 20px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            animation: slideIn 0.5s ease-out;
+            animation-fill-mode: both;
+        }
+
+        .menu-container .menu-item:nth-child(1) { animation-delay: 0.1s; }
+        .menu-container .menu-item:nth-child(2) { animation-delay: 0.2s; }
+        .menu-container .menu-item:nth-child(3) { animation-delay: 0.3s; }
+        .menu-container .menu-item:nth-child(4) { animation-delay: 0.4s; }
+        .menu-container .menu-item:nth-child(5) { animation-delay: 0.5s; }
+        .menu-container .menu-item:nth-child(6) { animation-delay: 0.6s; }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .menu-container .menu-item:hover {
+            background: linear-gradient(135deg, #356320 0%, #4a7c2c 100%);
+            color: white;
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(74, 124, 44, 0.3);
+            border-color: #4a7c2c;
+        }
+
+        .menu-container .menu-item.active {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            color: white;
+            border-color: #2d5016;
+        }
+
+        .menu-container .menu-icon {
+            font-size: 1.5em;
+            min-width: 30px;
+            text-align: center;
+        }
+
+        .menu-container .menu-text {
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+
+        .menu-container .menu-item a {
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 1;
+        }
+
+        .menu-container .menu-item:hover a,
+        .menu-container .menu-item.active a {
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .menu-container {
+                margin: 20px auto;
+            }
+
+            .menu-container .menu-header h1 {
+                font-size: 1.5em;
+            }
+
+            .menu-container .menu-item {
+                padding: 15px 18px;
+            }
+
+            .menu-container .menu-text {
+                font-size: 1em;
+            }
+        }
+&lt;/style&gt;
+&lt;div class="menu-container"&gt;
+&lt;div class="menu-header"&gt;
+&lt;h1&gt;🌿 Menú&lt;/h1&gt;
+&lt;/div&gt;
+&lt;div class="menu-items"&gt;
+&lt;div class="menu-item active"&gt;&lt;a href="exe-node:20251210221640QZOHFW"&gt; &lt;span class="menu-icon"&gt;🏠&lt;/span&gt; &lt;span class="menu-text"&gt;Portada&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;
+&lt;div class="menu-item"&gt;&lt;a href="exe-node:20251210221640FSAYBU"&gt; &lt;span class="menu-icon"&gt;🎯&lt;/span&gt; &lt;span class="menu-text"&gt;Objetivo de aprendizaje&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;
+&lt;div class="menu-item"&gt;&lt;a href="exe-node:20251210221640IXXLBS"&gt; &lt;span class="menu-icon"&gt;📚&lt;/span&gt; &lt;span class="menu-text"&gt;Contenidos&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;
+&lt;div class="menu-item"&gt;&lt;a href="exe-node:20251210221640RNMZDD"&gt; &lt;span class="menu-icon"&gt;👥&lt;/span&gt; &lt;span class="menu-text"&gt;Créditos del recurso&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;
+&lt;div class="menu-item"&gt;&lt;a href="exe-node:20251210221640GZQSPZ"&gt; &lt;span class="menu-icon"&gt;📖&lt;/span&gt; &lt;span class="menu-text"&gt;Bibliografía&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;
+&lt;div class="menu-item"&gt;&lt;a href="exe-node:20251210221640GZQSPZ"&gt; &lt;span class="menu-icon"&gt;📥&lt;/span&gt; &lt;span class="menu-text"&gt;Descarga recurso&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251201095807903OHH","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;style&gt;\n        .menu-container {\n            max-width: 500px;\n            width: 100%;\n            background: white;\n            border-radius: 15px;\n            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);\n            overflow: hidden;\n            animation: fadeIn 0.8s ease-out;\n            margin: 20px auto;\n        }\n\n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .menu-container .menu-header {\n            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);\n            padding: 30px;\n            text-align: center;\n            color: white;\n        }\n\n        .menu-container .menu-header h1 {\n            font-size: 2em;\n            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);\n            color: white;\n            margin: 0;\n        }\n\n        .menu-container .menu-items {\n            padding: 20px;\n        }\n\n        .menu-container .menu-item {\n            background: #f8f9fa;\n            border: 2px solid #e9ecef;\n            border-radius: 10px;\n            padding: 18px 20px;\n            margin-bottom: 12px;\n            display: flex;\n            align-items: center;\n            gap: 15px;\n            cursor: pointer;\n            transition: all 0.3s ease;\n            animation: slideIn 0.5s ease-out;\n            animation-fill-mode: both;\n        }\n\n        .menu-container .menu-item:nth-child(1) { animation-delay: 0.1s; }\n        .menu-container .menu-item:nth-child(2) { animation-delay: 0.2s; }\n        .menu-container .menu-item:nth-child(3) { animation-delay: 0.3s; }\n        .menu-container .menu-item:nth-child(4) { animation-delay: 0.4s; }\n        .menu-container .menu-item:nth-child(5) { animation-delay: 0.5s; }\n        .menu-container .menu-item:nth-child(6) { animation-delay: 0.6s; }\n\n        @keyframes slideIn {\n            from {\n                opacity: 0;\n                transform: translateX(-20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateX(0);\n            }\n        }\n\n        .menu-container .menu-item:hover {\n            background: linear-gradient(135deg, #356320 0%, #4a7c2c 100%);\n            color: white;\n            transform: translateX(5px);\n            box-shadow: 0 5px 15px rgba(74, 124, 44, 0.3);\n            border-color: #4a7c2c;\n        }\n\n        .menu-container .menu-item.active {\n            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);\n            color: white;\n            border-color: #2d5016;\n        }\n\n        .menu-container .menu-icon {\n            font-size: 1.5em;\n            min-width: 30px;\n            text-align: center;\n        }\n\n        .menu-container .menu-text {\n            font-size: 1.1em;\n            font-weight: 500;\n        }\n\n        .menu-container .menu-item a {\n            text-decoration: none;\n            color: inherit;\n            display: flex;\n            align-items: center;\n            gap: 15px;\n            flex: 1;\n        }\n\n        .menu-container .menu-item:hover a,\n        .menu-container .menu-item.active a {\n            color: white;\n        }\n\n        @media (max-width: 768px) {\n            .menu-container {\n                margin: 20px auto;\n            }\n\n            .menu-container .menu-header h1 {\n                font-size: 1.5em;\n            }\n\n            .menu-container .menu-item {\n                padding: 15px 18px;\n            }\n\n            .menu-container .menu-text {\n                font-size: 1em;\n            }\n        }\n&lt;/style&gt;\n&lt;div class=\"menu-container\"&gt;\n&lt;div class=\"menu-header\"&gt;\n&lt;h1&gt;🌿 Menú&lt;/h1&gt;\n&lt;/div&gt;\n&lt;div class=\"menu-items\"&gt;\n&lt;div class=\"menu-item active\"&gt;&lt;a href=\"exe-node:20251210221640QZOHFW\"&gt; &lt;span class=\"menu-icon\"&gt;🏠&lt;/span&gt; &lt;span class=\"menu-text\"&gt;Portada&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;\n&lt;div class=\"menu-item\"&gt;&lt;a href=\"exe-node:20251210221640FSAYBU\"&gt; &lt;span class=\"menu-icon\"&gt;🎯&lt;/span&gt; &lt;span class=\"menu-text\"&gt;Objetivo de aprendizaje&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;\n&lt;div class=\"menu-item\"&gt;&lt;a href=\"exe-node:20251210221640IXXLBS\"&gt; &lt;span class=\"menu-icon\"&gt;📚&lt;/span&gt; &lt;span class=\"menu-text\"&gt;Contenidos&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;\n&lt;div class=\"menu-item\"&gt;&lt;a href=\"exe-node:20251210221640RNMZDD\"&gt; &lt;span class=\"menu-icon\"&gt;👥&lt;/span&gt; &lt;span class=\"menu-text\"&gt;Créditos del recurso&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;\n&lt;div class=\"menu-item\"&gt;&lt;a href=\"exe-node:20251210221640GZQSPZ\"&gt; &lt;span class=\"menu-icon\"&gt;📖&lt;/span&gt; &lt;span class=\"menu-text\"&gt;Bibliografía&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;\n&lt;div class=\"menu-item\"&gt;&lt;a href=\"exe-node:20251210221640GZQSPZ\"&gt; &lt;span class=\"menu-icon\"&gt;📥&lt;/span&gt; &lt;span class=\"menu-text\"&gt;Descarga recurso&lt;/span&gt; &lt;/a&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure></odeNavStructures></ode>
